@@ -12,10 +12,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # ATUALIZADO PARA NODE 24 (Exigência do Capacitor e Firebase)
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '24'
 
       - name: Install dependencies
         run: |
@@ -25,17 +26,22 @@ jobs:
       - name: Build Web App
         run: npm run build
 
+      # NOVO: Configura o ambiente do Android SDK de forma garantida
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
       - name: Install Capacitor and Add Android
         run: |
           npm install --legacy-peer-deps @capacitor/core @capacitor/cli @capacitor/android
           npx cap add android || true
           npx cap sync android
 
+      # ATUALIZADO PARA JAVA 21 (Recomendado para o Android moderno)
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
-          java-version: '17'
+          java-version: '21'
 
       - name: Build APK
         run: |
