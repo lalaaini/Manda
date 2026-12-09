@@ -5,44 +5,44 @@ on:
     branches: [ main ]
   workflow_dispatch:
 
-env:
-  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true # Força o Node.js 24 para evitar o erro de depreciação
-
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v5 # Atualizado para v5
+        uses: actions/checkout@v4
 
       - name: Setup Node.js
-        uses: actions/setup-node@v5 # Atualizado para v5
+        uses: actions/setup-node@v4
         with:
-          node-version: '22' # Versão recomendada para o Capacitor
-          cache: 'npm'
+          node-version: '22'
 
       - name: Install dependencies
-        run: npm install # 'npm install' em vez de 'npm ci' para evitar erro de lock file
+        run: npm install
 
-      - name: Build web app
+      - name: Build Web App
         run: npm run build
 
+      - name: Install Capacitor and Add Android
+        run: |
+          npm install @capacitor/core @capacitor/cli @capacitor/android
+          npx cap add android || true
+          npx cap sync android
+
       - name: Setup Java
-        uses: actions/setup-java@v5 # Atualizado para v5 (resolve o aviso do setup-java@v4)
+        uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Capacitor Sync
-        run: npx cap sync android
-
       - name: Build APK
         run: |
           cd android
+          chmod +x gradlew
           ./gradlew assembleDebug
 
       - name: Upload APK
-        uses: actions/upload-artifact@v5 # Atualizado para v5
+        uses: actions/upload-artifact@v4
         with:
           name: app-debug
           path: android/app/build/outputs/apk/debug/app-debug.apk
