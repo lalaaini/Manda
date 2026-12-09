@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="hfMaskBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+  </defs>
+  <!-- Full-bleed solid/gradient background for Android maskable icon -->
+  <rect width="512" height="512" fill="url(#hfMaskBg)" />
+  <!-- Safe-zone inner emblem (scaled inside central 76% circle so Android never clips) -->
+  <circle cx="256" cy="256" r="184" fill="#FFFFFF" fill-opacity="0.10" />
+  <g transform="translate(256 256) scale(0.74) translate(-256 -256)" fill="none" stroke="#FFFFFF" stroke-width="36" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 134 148 L 172 174" />
+    <path d="M 116 238 L 158 264" />
+    <path d="M 128 386 L 166 308" />
+    <path d="M 218 168 L 368 168 C 348 258 292 332 204 384" />
+    <path d="M 232 222 C 266 286 320 344 390 384" />
+  </g>
+</svg>

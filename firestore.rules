@@ -1,0 +1,202 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global Safety Net (Default Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // ==================== PRIMITIVES ====================
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isVerifiedOwner(userId) {
+      return isVerified() && isValidId(userId) && request.auth.uid == userId;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function hasProfileParent(userId) {
+      return exists(/databases/$(database)/documents/users/$(userId)/sync/profile) ||
+             existsAfter(/databases/$(database)/documents/users/$(userId)/sync/profile);
+    }
+
+    // ==================== VALIDATION BLUEPRINTS ====================
+    function isValidSkillsMap(skills) {
+      return skills is map &&
+        skills.keys().hasAll(['listening', 'reading', 'writing', 'characters', 'vocabulary']) &&
+        skills.keys().hasOnly(['listening', 'reading', 'writing', 'characters', 'vocabulary']) &&
+        skills.listening is number && skills.listening >= 0 && skills.listening <= 100 &&
+        skills.reading is number && skills.reading >= 0 && skills.reading <= 100 &&
+        skills.writing is number && skills.writing >= 0 && skills.writing <= 100 &&
+        skills.characters is number && skills.characters >= 0 && skills.characters <= 100 &&
+        skills.vocabulary is number && skills.vocabulary >= 0 && skills.vocabulary <= 100;
+    }
+
+    function isValidBoundedStringList(arr, maxItems, maxItemLen) {
+      return arr is list &&
+        arr.size() <= maxItems &&
+        (arr.size() == 0 || (arr[0] is string && arr[0].size() <= maxItemLen));
+    }
+
+    function isValidSyncProfile(data, userId) {
+      return data.keys().hasAll([
+          'ownerId', 'estimatedHSK', 'targetHSK', 'onboardingCompleted', 'tutorialSeen',
+          'streakDays', 'lastStudyDate', 'pinyinMode', 'toneColorsEnabled', 'speechRate',
+          'skills', 'weakPoints', 'lastActivityTitle', 'lastActivityRoute',
+          'dailyGoalType', 'dailyGoalTarget', 'dailyGoalCompleted', 'dailyGoalDate',
+          'blockedPackages', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'ownerId', 'estimatedHSK', 'targetHSK', 'onboardingCompleted', 'tutorialSeen',
+          'streakDays', 'lastStudyDate', 'pinyinMode', 'toneColorsEnabled', 'speechRate',
+          'skills', 'weakPoints', 'lastActivityTitle', 'lastActivityRoute',
+          'dailyGoalType', 'dailyGoalTarget', 'dailyGoalCompleted', 'dailyGoalDate',
+          'blockedPackages', 'createdAt', 'updatedAt'
+        ]) &&
+        data.ownerId is string && data.ownerId == userId && data.ownerId == request.auth.uid && isValidId(data.ownerId) &&
+        data.estimatedHSK is number && data.estimatedHSK >= 1 && data.estimatedHSK <= 9 &&
+        data.targetHSK is number && data.targetHSK >= 1 && data.targetHSK <= 9 &&
+        data.onboardingCompleted is bool &&
+        data.tutorialSeen is bool &&
+        data.streakDays is number && data.streakDays >= 0 && data.streakDays <= 10000 &&
+        data.lastStudyDate is string && data.lastStudyDate.size() <= 20 &&
+        data.pinyinMode is string && data.pinyinMode.size() <= 16 && data.pinyinMode in ['all', 'new_only', 'hidden'] &&
+        data.toneColorsEnabled is bool &&
+        data.speechRate is number && data.speechRate >= 0.5 && data.speechRate <= 2.0 &&
+        isValidSkillsMap(data.skills) &&
+        isValidBoundedStringList(data.weakPoints, 10, 80) &&
+        data.lastActivityTitle is string && data.lastActivityTitle.size() <= 140 &&
+        data.lastActivityRoute is string && data.lastActivityRoute.size() <= 16 && data.lastActivityRoute in ['home', 'exam', 'hanzi', 'tutor', 'stats'] &&
+        data.dailyGoalType is string && data.dailyGoalType.size() <= 16 && data.dailyGoalType in ['exam', 'lessons'] &&
+        data.dailyGoalTarget is number && data.dailyGoalTarget >= 1 && data.dailyGoalTarget <= 20 &&
+        data.dailyGoalCompleted is number && data.dailyGoalCompleted >= 0 && data.dailyGoalCompleted <= 100 &&
+        data.dailyGoalDate is string && data.dailyGoalDate.size() <= 20 &&
+        isValidBoundedStringList(data.blockedPackages, 20, 120) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidSRSItem(data, userId) {
+      return data.keys().hasAll([
+          'ownerId', 'hanzi', 'status', 'intervalDays', 'easeFactor',
+          'repetitions', 'nextReviewAt', 'lastReviewedAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'ownerId', 'hanzi', 'status', 'intervalDays', 'easeFactor',
+          'repetitions', 'nextReviewAt', 'lastReviewedAt', 'updatedAt'
+        ]) &&
+        data.ownerId is string && data.ownerId == userId && data.ownerId == request.auth.uid && isValidId(data.ownerId) &&
+        data.hanzi is string && data.hanzi.size() >= 1 && data.hanzi.size() <= 24 &&
+        data.status is string && data.status.size() <= 16 && data.status in ['new', 'learning', 'mastered'] &&
+        data.intervalDays is number && data.intervalDays >= 0 && data.intervalDays <= 3650 &&
+        data.easeFactor is number && data.easeFactor >= 1.1 && data.easeFactor <= 4.0 &&
+        data.repetitions is number && data.repetitions >= 0 && data.repetitions <= 10000 &&
+        data.nextReviewAt is number && data.nextReviewAt >= 0 &&
+        data.lastReviewedAt is number && data.lastReviewedAt >= 0 &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidErrorLog(data, userId) {
+      return data.keys().hasAll([
+          'ownerId', 'category', 'hanzi', 'detail', 'grammarTag', 'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'ownerId', 'category', 'hanzi', 'detail', 'grammarTag', 'createdAt'
+        ]) &&
+        data.ownerId is string && data.ownerId == userId && data.ownerId == request.auth.uid && isValidId(data.ownerId) &&
+        data.category is string && data.category.size() <= 16 && data.category in ['stroke', 'exam', 'pinyin', 'grammar'] &&
+        data.hanzi is string && data.hanzi.size() <= 40 &&
+        data.detail is string && data.detail.size() <= 240 &&
+        data.grammarTag is string && data.grammarTag.size() <= 80 &&
+        data.createdAt is timestamp;
+    }
+
+    // ==================== COLLECTION RULES ====================
+
+    // 1. User Sync Profile (/users/{userId}/sync/profile)
+    match /users/{userId}/sync/profile {
+      allow get: if isVerifiedOwner(userId);
+      allow list: if false;
+
+      allow create: if isVerifiedOwner(userId) &&
+        isValidSyncProfile(incoming(), userId) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+
+      allow update: if isVerifiedOwner(userId) &&
+        isValidSyncProfile(incoming(), userId) &&
+        incoming().ownerId == existing().ownerId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'estimatedHSK', 'targetHSK', 'onboardingCompleted', 'tutorialSeen',
+          'streakDays', 'lastStudyDate', 'pinyinMode', 'toneColorsEnabled', 'speechRate',
+          'skills', 'weakPoints', 'lastActivityTitle', 'lastActivityRoute',
+          'dailyGoalType', 'dailyGoalTarget', 'dailyGoalCompleted', 'dailyGoalDate',
+          'blockedPackages', 'updatedAt'
+        ]);
+
+      allow delete: if isVerifiedOwner(userId);
+    }
+
+    // 2. User SRS Vocabulary (/users/{userId}/srs/{wordId})
+    match /users/{userId}/srs/{wordId} {
+      allow get: if isVerifiedOwner(userId) && isValidId(wordId);
+      allow list: if isVerifiedOwner(userId) && resource.data.ownerId == request.auth.uid;
+
+      allow create: if isVerifiedOwner(userId) &&
+        isValidId(wordId) &&
+        isValidSRSItem(incoming(), userId) &&
+        incoming().updatedAt == request.time &&
+        hasProfileParent(userId);
+
+      allow update: if isVerifiedOwner(userId) &&
+        isValidId(wordId) &&
+        isValidSRSItem(incoming(), userId) &&
+        incoming().ownerId == existing().ownerId &&
+        incoming().hanzi == existing().hanzi &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'status', 'intervalDays', 'easeFactor', 'repetitions',
+          'nextReviewAt', 'lastReviewedAt', 'updatedAt'
+        ]) &&
+        hasProfileParent(userId);
+
+      allow delete: if isVerifiedOwner(userId) && isValidId(wordId);
+    }
+
+    // 3. User Error History (/users/{userId}/errors/{errorId})
+    match /users/{userId}/errors/{errorId} {
+      allow get: if isVerifiedOwner(userId) && isValidId(errorId);
+      allow list: if isVerifiedOwner(userId) && resource.data.ownerId == request.auth.uid;
+
+      allow create: if isVerifiedOwner(userId) &&
+        isValidId(errorId) &&
+        isValidErrorLog(incoming(), userId) &&
+        incoming().createdAt == request.time &&
+        hasProfileParent(userId);
+
+      // Error logs are immutable append-only records
+      allow update: if false;
+      allow delete: if isVerifiedOwner(userId) && isValidId(errorId);
+    }
+  }
+}

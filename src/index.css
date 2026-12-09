@@ -1,0 +1,151 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", system-ui, sans-serif;
+  --font-story: "Plus Jakarta Sans", "Space Grotesk", -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif;
+  --font-hanzi: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+
+  --color-ink: #141418;
+  --color-body: #141418;
+  --color-muted: #6E6E77;
+  --color-canvas: #F8F8FA;
+  --color-surface: #FFFFFF;
+  --color-primary: #141418;
+  --color-aura-blue: #5B7CFA;
+  --color-aura-lilac: #C5A3FF;
+  --color-aura-mint: #4CE0B3;
+  --color-success: #4CE0B3;
+}
+
+:root {
+  --bg-canvas: #F8F8FA;
+  --bg-surface: #FFFFFF;
+  --bg-surface-subtle: #F3F4F6;
+  --border-subtle: #ECECF0;
+  --shadow-card: 0 4px 20px rgba(20, 20, 24, 0.04);
+  --text-primary: #141418;
+  --text-secondary: #6E6E77;
+  --btn-primary-bg: #141418;
+  --btn-primary-text: #FFFFFF;
+  --accent-blue: #5B7CFA;
+  --accent-lilac: #C5A3FF;
+  --accent-mint: #4CE0B3;
+  --gradient-aura: linear-gradient(135deg, #5B7CFA 0%, #C5A3FF 50%, #4CE0B3 100%);
+}
+
+.dark {
+  --bg-canvas: #0E0E11;
+  --bg-surface: #16161B;
+  --bg-surface-subtle: #1F1F26;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.32);
+  --text-primary: #F5F5F7;
+  --text-secondary: #9898A2;
+  --btn-primary-bg: #F5F5F7;
+  --btn-primary-text: #141418;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: var(--text-primary);
+    background-color: var(--bg-canvas);
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  .font-hanzi {
+    font-family: var(--font-hanzi);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--accent-blue);
+    outline-offset: 2px;
+  }
+}
+
+/* Reusable semantic brand helpers */
+.manda-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  border-radius: 22px;
+}
+
+.manda-aura-gradient {
+  background-image: var(--gradient-aura);
+}
+
+/* Ruby & Smart Pinyin typography */
+ruby.hanzi-ruby {
+  ruby-align: center;
+  ruby-position: over;
+  display: inline-ruby;
+}
+
+ruby.hanzi-ruby rt {
+  font-family: var(--font-sans);
+  font-size: 0.52em;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  user-select: none;
+}
+
+/* Tone color utility classes (calibrated for Light & Obsidian Dark surfaces) */
+.tone-1 { color: #DC2626; }
+.tone-2 { color: #16A34A; }
+.tone-3 { color: #5B7CFA; }
+.tone-4 { color: #8B5CF6; }
+.tone-5 { color: #6E6E77; }
+
+.dark .tone-1 { color: #F87171; }
+.dark .tone-2 { color: #4CE0B3; }
+.dark .tone-3 { color: #7C9BFF; }
+.dark .tone-4 { color: #C5A3FF; }
+.dark .tone-5 { color: #9898A2; }
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(20, 20, 24, 0.14);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(20, 20, 24, 0.28);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(245, 245, 247, 0.16);
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 245, 247, 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "entities": {
+    "UserSyncProfile": {
+      "title": "UserSyncProfile",
+      "description": "Cloud-synced learning profile, Pinyin preferences, last active study item, and App Blocker daily goals for a HanziFlow learner.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "estimatedHSK": {
+          "type": "number",
+          "description": "Decimal HSK 3.0 proficiency score from 1.0 to 9.0."
+        },
+        "targetHSK": {
+          "type": "number",
+          "description": "Target HSK 3.0 level integer 1 to 9."
+        },
+        "onboardingCompleted": {
+          "type": "boolean"
+        },
+        "tutorialSeen": {
+          "type": "boolean"
+        },
+        "streakDays": {
+          "type": "number"
+        },
+        "lastStudyDate": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "pinyinMode": {
+          "type": "string",
+          "enum": ["all", "new_only", "hidden"],
+          "maxLength": 16
+        },
+        "toneColorsEnabled": {
+          "type": "boolean"
+        },
+        "speechRate": {
+          "type": "number"
+        },
+        "skills": {
+          "type": "object",
+          "description": "Map of 5 skill pillar scores (0-100)."
+        },
+        "weakPoints": {
+          "type": "array",
+          "description": "Up to 10 short weak-point grammar or skill tags."
+        },
+        "lastActivityTitle": {
+          "type": "string",
+          "maxLength": 140
+        },
+        "lastActivityRoute": {
+          "type": "string",
+          "enum": ["home", "exam", "hanzi", "tutor", "stats"],
+          "maxLength": 16
+        },
+        "dailyGoalType": {
+          "type": "string",
+          "enum": ["exam", "lessons"],
+          "maxLength": 16
+        },
+        "dailyGoalTarget": {
+          "type": "number"
+        },
+        "dailyGoalCompleted": {
+          "type": "number"
+        },
+        "dailyGoalDate": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "blockedPackages": {
+          "type": "array",
+          "description": "Up to 20 Android package identifiers managed by the App Blocker."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "ownerId",
+        "estimatedHSK",
+        "targetHSK",
+        "onboardingCompleted",
+        "tutorialSeen",
+        "streakDays",
+        "lastStudyDate",
+        "pinyinMode",
+        "toneColorsEnabled",
+        "speechRate",
+        "skills",
+        "weakPoints",
+        "lastActivityTitle",
+        "lastActivityRoute",
+        "dailyGoalType",
+        "dailyGoalTarget",
+        "dailyGoalCompleted",
+        "dailyGoalDate",
+        "blockedPackages",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "UserSRSItem": {
+      "title": "UserSRSItem",
+      "description": "Spaced repetition (SM-2) review record for a Hanzi vocabulary item.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "hanzi": {
+          "type": "string",
+          "maxLength": 24
+        },
+        "status": {
+          "type": "string",
+          "enum": ["new", "learning", "mastered"],
+          "maxLength": 16
+        },
+        "intervalDays": {
+          "type": "number"
+        },
+        "easeFactor": {
+          "type": "number"
+        },
+        "repetitions": {
+          "type": "number"
+        },
+        "nextReviewAt": {
+          "type": "number"
+        },
+        "lastReviewedAt": {
+          "type": "number"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "ownerId",
+        "hanzi",
+        "status",
+        "intervalDays",
+        "easeFactor",
+        "repetitions",
+        "nextReviewAt",
+        "lastReviewedAt",
+        "updatedAt"
+      ]
+    },
+    "UserErrorLog": {
+      "title": "UserErrorLog",
+      "description": "Error history item recorded during stroke practice or HSK exams.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "category": {
+          "type": "string",
+          "enum": ["stroke", "exam", "pinyin", "grammar"],
+          "maxLength": 16
+        },
+        "hanzi": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "detail": {
+          "type": "string",
+          "maxLength": 240
+        },
+        "grammarTag": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "ownerId",
+        "category",
+        "hanzi",
+        "detail",
+        "grammarTag",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/sync/profile": {
+      "schema": { "$ref": "#/entities/UserSyncProfile" },
+      "description": "Single private sync profile document per authenticated learner."
+    },
+    "/users/{userId}/srs/{wordId}": {
+      "schema": { "$ref": "#/entities/UserSRSItem" },
+      "description": "Per-word SRS mastery records owned by the learner."
+    },
+    "/users/{userId}/errors/{errorId}": {
+      "schema": { "$ref": "#/entities/UserErrorLog" },
+      "description": "Append-only error history log owned by the learner."
+    }
+  }
+}

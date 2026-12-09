@@ -1,0 +1,6270 @@
+[
+  {
+    "id": "kangxi-001",
+    "number": 1,
+    "strokes": 1,
+    "radical": "一",
+    "pinyin": "yī",
+    "namePt": "Um",
+    "significado": "Unidade, linha horizontal, céu ou chão",
+    "evolucao": "Um único traço horizontal simbolizando a unidade primordial, o teto ou o horizonte.",
+    "deducao": "Traz a noção abstrata de unidade, linha horizontal, céu ou chão, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "上",
+        "pinyin": "shàng",
+        "meaning": "acima"
+      },
+      {
+        "hanzi": "下",
+        "pinyin": "xià",
+        "meaning": "abaixo"
+      },
+      {
+        "hanzi": "三",
+        "pinyin": "sān",
+        "meaning": "três"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-002",
+    "number": 2,
+    "strokes": 1,
+    "radical": "丨",
+    "pinyin": "gǔn",
+    "namePt": "Linha vertical",
+    "significado": "Eixo vertical, conexão entre céu e terra",
+    "evolucao": "Um traço reto de cima a baixo representando um bastão ou eixo central.",
+    "deducao": "Traz a noção abstrata de eixo vertical, conexão entre céu e terra, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "中",
+        "pinyin": "zhōng",
+        "meaning": "meio / centro"
+      },
+      {
+        "hanzi": "丰",
+        "pinyin": "fēng",
+        "meaning": "abundante"
+      },
+      {
+        "hanzi": "串",
+        "pinyin": "chuàn",
+        "meaning": "espeto / sequência"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-003",
+    "number": 3,
+    "strokes": 1,
+    "radical": "丶",
+    "pinyin": "zhǔ",
+    "namePt": "Ponto / Chama",
+    "significado": "Ponto, gota ou chama de lamparina",
+    "evolucao": "Pictograma de uma pequena chama acesa no pavio de uma lamparina.",
+    "deducao": "Traz a noção abstrata de ponto, gota ou chama de lamparina, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "主",
+        "pinyin": "zhǔ",
+        "meaning": "principal / anfitrião"
+      },
+      {
+        "hanzi": "义",
+        "pinyin": "yì",
+        "meaning": "justiça"
+      },
+      {
+        "hanzi": "丸",
+        "pinyin": "wán",
+        "meaning": "esfera / pílula"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-004",
+    "number": 4,
+    "strokes": 1,
+    "radical": "丿",
+    "pinyin": "piě",
+    "namePt": "Traço curvo",
+    "significado": "Corte, movimento inclinado para a esquerda",
+    "evolucao": "Traço diagonal curvo lembrando uma lâmina ou ramo inclinado.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a traço curvo (corte, movimento inclinado para a esquerda), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "久",
+        "pinyin": "jiǔ",
+        "meaning": "longo tempo"
+      },
+      {
+        "hanzi": "么",
+        "pinyin": "me",
+        "meaning": "sufixo interrogativo"
+      },
+      {
+        "hanzi": "乃",
+        "pinyin": "nǎi",
+        "meaning": "então / ser"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-005",
+    "number": 5,
+    "strokes": 1,
+    "radical": "乙",
+    "variant": "乚",
+    "pinyin": "yǐ",
+    "namePt": "Segundo / Gancho",
+    "significado": "Curva, broto emergindo, segundo na ordem",
+    "evolucao": "Forma sinuosa de uma planta jovem brotando com esforço do solo.",
+    "deducao": "Traz a noção abstrata de curva, broto emergindo, segundo na ordem, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "九",
+        "pinyin": "jiǔ",
+        "meaning": "nove"
+      },
+      {
+        "hanzi": "乞",
+        "pinyin": "qǐ",
+        "meaning": "pedir / mendigar"
+      },
+      {
+        "hanzi": "也",
+        "pinyin": "yě",
+        "meaning": "também"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-006",
+    "number": 6,
+    "strokes": 1,
+    "radical": "亅",
+    "pinyin": "jué",
+    "namePt": "Gancho vertical",
+    "significado": "Gancho, fisga, algo curvado na ponta",
+    "evolucao": "Traço vertical finalizado com um pequeno gancho como um anzol.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a gancho vertical (gancho, fisga, algo curvado na ponta) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "了",
+        "pinyin": "le",
+        "meaning": "partícula de conclusão"
+      },
+      {
+        "hanzi": "事",
+        "pinyin": "shì",
+        "meaning": "assunto / coisa"
+      },
+      {
+        "hanzi": "予",
+        "pinyin": "yǔ",
+        "meaning": "conceder"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-007",
+    "number": 7,
+    "strokes": 2,
+    "radical": "二",
+    "pinyin": "èr",
+    "namePt": "Dois",
+    "significado": "Dualidade, céu e terra, par",
+    "evolucao": "Duas linhas paralelas simbolizando o céu acima e a terra abaixo.",
+    "deducao": "Traz a noção abstrata de dualidade, céu e terra, par, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "五",
+        "pinyin": "wǔ",
+        "meaning": "cinco"
+      },
+      {
+        "hanzi": "些",
+        "pinyin": "xiē",
+        "meaning": "alguns"
+      },
+      {
+        "hanzi": "亚",
+        "pinyin": "yà",
+        "meaning": "Ásia / segundo"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-008",
+    "number": 8,
+    "strokes": 2,
+    "radical": "亠",
+    "pinyin": "tóu",
+    "namePt": "Tampa / Topo",
+    "significado": "Topo, tampa, cobertura superior",
+    "evolucao": "Um ponto sobre uma barra horizontal sugerindo o topo de um telhado ou cabeça.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a tampa / topo (topo, tampa, cobertura superior) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "京",
+        "pinyin": "jīng",
+        "meaning": "capital"
+      },
+      {
+        "hanzi": "亮",
+        "pinyin": "liàng",
+        "meaning": "brilhante"
+      },
+      {
+        "hanzi": "交",
+        "pinyin": "jiāo",
+        "meaning": "entregar / cruzar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-009",
+    "number": 9,
+    "strokes": 2,
+    "radical": "人",
+    "variant": "亻",
+    "pinyin": "rén",
+    "namePt": "Pessoa",
+    "significado": "Ser humano, ações e relações humanas",
+    "evolucao": "Silhueta de uma pessoa vista de perfil caminhando; na esquerda vira 亻.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (ser humano, ações e relações humanas), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "你",
+        "pinyin": "nǐ",
+        "meaning": "você"
+      },
+      {
+        "hanzi": "他",
+        "pinyin": "tā",
+        "meaning": "ele"
+      },
+      {
+        "hanzi": "休",
+        "pinyin": "xiū",
+        "meaning": "descansar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-010",
+    "number": 10,
+    "strokes": 2,
+    "radical": "儿",
+    "pinyin": "ér",
+    "namePt": "Pernas / Criança",
+    "significado": "Pernas humanas, criança, movimento em pé",
+    "evolucao": "Duas pernas estilizadas sustentando o corpo; representa também uma criança.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (pernas humanas, criança, movimento em pé), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "先",
+        "pinyin": "xiān",
+        "meaning": "primeiro"
+      },
+      {
+        "hanzi": "元",
+        "pinyin": "yuán",
+        "meaning": "origem / yuan"
+      },
+      {
+        "hanzi": "光",
+        "pinyin": "guāng",
+        "meaning": "luz"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-011",
+    "number": 11,
+    "strokes": 2,
+    "radical": "入",
+    "pinyin": "rù",
+    "namePt": "Entrar",
+    "significado": "Entrada, penetração, interiorização",
+    "evolucao": "Duas linhas convergindo para dentro como raízes entrando na terra.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a entrar (entrada, penetração, interiorização), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "内",
+        "pinyin": "nèi",
+        "meaning": "interior / dentro"
+      },
+      {
+        "hanzi": "全",
+        "pinyin": "quán",
+        "meaning": "completo"
+      },
+      {
+        "hanzi": "两",
+        "pinyin": "liǎng",
+        "meaning": "dois (par)"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-012",
+    "number": 12,
+    "strokes": 2,
+    "radical": "八",
+    "variant": "丷",
+    "pinyin": "bā",
+    "namePt": "Oito / Dividir",
+    "significado": "Divisão, separação, distribuição",
+    "evolucao": "Dois traços abrindo-se em direções opostas simbolizando dividir ao meio.",
+    "deducao": "Traz a noção abstrata de divisão, separação, distribuição, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "公",
+        "pinyin": "gōng",
+        "meaning": "público"
+      },
+      {
+        "hanzi": "共",
+        "pinyin": "gòng",
+        "meaning": "juntos"
+      },
+      {
+        "hanzi": "关",
+        "pinyin": "guān",
+        "meaning": "fechar / relação"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-013",
+    "number": 13,
+    "strokes": 2,
+    "radical": "冂",
+    "pinyin": "jiōng",
+    "namePt": "Fronteira / Recinto",
+    "significado": "Espaço aberto delimitado, fronteira",
+    "evolucao": "Desenho de muros delimitando uma área ou território distante.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a fronteira / recinto (espaço aberto delimitado, fronteira) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "同",
+        "pinyin": "tóng",
+        "meaning": "mesmo / igual"
+      },
+      {
+        "hanzi": "周",
+        "pinyin": "zhōu",
+        "meaning": "semana / ao redor"
+      },
+      {
+        "hanzi": "网",
+        "pinyin": "wǎng",
+        "meaning": "rede / internet"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-014",
+    "number": 14,
+    "strokes": 2,
+    "radical": "冖",
+    "pinyin": "mì",
+    "namePt": "Cobertura",
+    "significado": "Cobrir, pano sobre objeto, teto simples",
+    "evolucao": "Traço arqueado retratando um pano cobrindo algo por cima.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a cobertura (cobrir, pano sobre objeto, teto simples) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "写",
+        "pinyin": "xiě",
+        "meaning": "escrever"
+      },
+      {
+        "hanzi": "军",
+        "pinyin": "jūn",
+        "meaning": "exército"
+      },
+      {
+        "hanzi": "冠",
+        "pinyin": "guān",
+        "meaning": "coroa"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-015",
+    "number": 15,
+    "strokes": 2,
+    "radical": "冫",
+    "pinyin": "bīng",
+    "namePt": "Gelo",
+    "significado": "Gelo, frio, congelamento, inverno",
+    "evolucao": "Duas pequenas rachaduras em uma placa de gelo congelado.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de gelo (gelo, frio, congelamento, inverno) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "冷",
+        "pinyin": "lěng",
+        "meaning": "frio"
+      },
+      {
+        "hanzi": "冰",
+        "pinyin": "bīng",
+        "meaning": "gelo"
+      },
+      {
+        "hanzi": "冬",
+        "pinyin": "dōng",
+        "meaning": "inverno"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-016",
+    "number": 16,
+    "strokes": 2,
+    "radical": "几",
+    "pinyin": "jī",
+    "namePt": "Mesa baixa",
+    "significado": "Banquinho, mesa pequena, apoio",
+    "evolucao": "Pictograma de uma pequena mesa tradicional chinesa de dois pés.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a mesa baixa (banquinho, mesa pequena, apoio) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "机",
+        "pinyin": "jī",
+        "meaning": "máquina"
+      },
+      {
+        "hanzi": "凡",
+        "pinyin": "fán",
+        "meaning": "comum / todo"
+      },
+      {
+        "hanzi": "风",
+        "pinyin": "fēng",
+        "meaning": "vento"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-017",
+    "number": 17,
+    "strokes": 2,
+    "radical": "凵",
+    "pinyin": "kǎn",
+    "namePt": "Recipiente aberto",
+    "significado": "Caixa aberta, buraco, saída",
+    "evolucao": "Três lados de uma cova ou caixa aberta para cima.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a recipiente aberto (caixa aberta, buraco, saída) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "出",
+        "pinyin": "chū",
+        "meaning": "sair"
+      },
+      {
+        "hanzi": "画",
+        "pinyin": "huà",
+        "meaning": "desenhar / pintura"
+      },
+      {
+        "hanzi": "凶",
+        "pinyin": "xiōng",
+        "meaning": "feroz / perigoso"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-018",
+    "number": 18,
+    "strokes": 2,
+    "radical": "刀",
+    "variant": "刂",
+    "pinyin": "dāo",
+    "namePt": "Faca / Lâmina",
+    "significado": "Corte, separação, instrumento afiado",
+    "evolucao": "Desenho de uma faca curva; na lateral direita assume a forma reta 刂.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a faca / lâmina (corte, separação, instrumento afiado) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "分",
+        "pinyin": "fēn",
+        "meaning": "dividir / minuto"
+      },
+      {
+        "hanzi": "切",
+        "pinyin": "qiē",
+        "meaning": "cortar"
+      },
+      {
+        "hanzi": "到",
+        "pinyin": "dào",
+        "meaning": "chegar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-019",
+    "number": 19,
+    "strokes": 2,
+    "radical": "力",
+    "pinyin": "lì",
+    "namePt": "Força / Poder",
+    "significado": "Força física, esforço, trabalho",
+    "evolucao": "Pictograma de um arado antigo ou braço musculoso em esforço.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a força / poder (força física, esforço, trabalho), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "动",
+        "pinyin": "dòng",
+        "meaning": "mover"
+      },
+      {
+        "hanzi": "办",
+        "pinyin": "bàn",
+        "meaning": "resolver / fazer"
+      },
+      {
+        "hanzi": "努",
+        "pinyin": "nǔ",
+        "meaning": "esforçar-se"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-020",
+    "number": 20,
+    "strokes": 2,
+    "radical": "勹",
+    "pinyin": "bāo",
+    "namePt": "Envolver",
+    "significado": "Abraçar, embrulhar, conter",
+    "evolucao": "Braço curvado envolvendo um objeto ou feto em proteção.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a envolver (abraçar, embrulhar, conter), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "包",
+        "pinyin": "bāo",
+        "meaning": "bolsa / embrulhar"
+      },
+      {
+        "hanzi": "句",
+        "pinyin": "jù",
+        "meaning": "frase"
+      },
+      {
+        "hanzi": "勺",
+        "pinyin": "sháo",
+        "meaning": "colher"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-021",
+    "number": 21,
+    "strokes": 2,
+    "radical": "匕",
+    "pinyin": "bǐ",
+    "namePt": "Colher / Adaga",
+    "significado": "Colher antiga, comparação, transformação",
+    "evolucao": "Pictograma de uma pequena colher ou pessoa virada para o lado.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a colher / adaga (colher antiga, comparação, transformação) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "北",
+        "pinyin": "běi",
+        "meaning": "norte"
+      },
+      {
+        "hanzi": "化",
+        "pinyin": "huà",
+        "meaning": "transformar"
+      },
+      {
+        "hanzi": "比",
+        "pinyin": "bǐ",
+        "meaning": "comparar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-022",
+    "number": 22,
+    "strokes": 2,
+    "radical": "匚",
+    "pinyin": "fāng",
+    "namePt": "Caixa lateral",
+    "significado": "Caixa quadrada, cesta retangular",
+    "evolucao": "Recipiente retangular visto de lado usado para guardar pertences.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a caixa lateral (caixa quadrada, cesta retangular) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "区",
+        "pinyin": "qū",
+        "meaning": "distrito / área"
+      },
+      {
+        "hanzi": "医",
+        "pinyin": "yī",
+        "meaning": "medicina / médico"
+      },
+      {
+        "hanzi": "匠",
+        "pinyin": "jiàng",
+        "meaning": "artesão"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-023",
+    "number": 23,
+    "strokes": 2,
+    "radical": "匸",
+    "pinyin": "xǐ",
+    "namePt": "Esconderijo",
+    "significado": "Ocultar, guardar escondido",
+    "evolucao": "Caixa de tampa projetada usada para esconder objetos valiosos.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a esconderijo (ocultar, guardar escondido), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "匹",
+        "pinyin": "pǐ",
+        "meaning": "classificador de cavalos"
+      },
+      {
+        "hanzi": "匿",
+        "pinyin": "nì",
+        "meaning": "ocultar / anônimo"
+      },
+      {
+        "hanzi": "匾",
+        "pinyin": "biǎn",
+        "meaning": "placa horizontal"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-024",
+    "number": 24,
+    "strokes": 2,
+    "radical": "十",
+    "pinyin": "shí",
+    "namePt": "Dez / Cruz",
+    "significado": "Plenitude, dez, agulha ou cruzamento",
+    "evolucao": "Cruzamento vertical e horizontal representando as quatro direções completas.",
+    "deducao": "Traz a noção abstrata de plenitude, dez, agulha ou cruzamento, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "千",
+        "pinyin": "qiān",
+        "meaning": "mil"
+      },
+      {
+        "hanzi": "南",
+        "pinyin": "nán",
+        "meaning": "sul"
+      },
+      {
+        "hanzi": "半",
+        "pinyin": "bàn",
+        "meaning": "metade"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-025",
+    "number": 25,
+    "strokes": 2,
+    "radical": "卜",
+    "pinyin": "bǔ",
+    "namePt": "Adivinhação",
+    "significado": "Oráculo, rachadura em casco de tartaruga",
+    "evolucao": "Rachadura em forma de Y surgida ao aquecer ossos oraculares na dinastia Shang.",
+    "deducao": "Traz a noção abstrata de oráculo, rachadura em casco de tartaruga, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "占",
+        "pinyin": "zhàn",
+        "meaning": "ocupar / prever"
+      },
+      {
+        "hanzi": "卡",
+        "pinyin": "kǎ",
+        "meaning": "cartão"
+      },
+      {
+        "hanzi": "外",
+        "pinyin": "wài",
+        "meaning": "fora"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-026",
+    "number": 26,
+    "strokes": 2,
+    "radical": "卩",
+    "variant": "㔾",
+    "pinyin": "jié",
+    "namePt": "Selo / Ajoelhar",
+    "significado": "Selo oficial, nó, pessoa ajoelhada",
+    "evolucao": "Pessoa ajoelhada ou metade de um selo de bambu dividido para autenticação.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (selo oficial, nó, pessoa ajoelhada), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "印",
+        "pinyin": "yìn",
+        "meaning": "imprimir / carimbo"
+      },
+      {
+        "hanzi": "即",
+        "pinyin": "jí",
+        "meaning": "imediatamente"
+      },
+      {
+        "hanzi": "卫",
+        "pinyin": "wèi",
+        "meaning": "proteger / guarda"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-027",
+    "number": 27,
+    "strokes": 2,
+    "radical": "厂",
+    "pinyin": "hǎn",
+    "namePt": "Penhasco",
+    "significado": "Rocha saliente, abrigo natural, fábrica",
+    "evolucao": "Pictograma de um penhasco de pedra sob o qual pessoas podiam se abrigar.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de penhasco (rocha saliente, abrigo natural, fábrica) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "厅",
+        "pinyin": "tīng",
+        "meaning": "salão"
+      },
+      {
+        "hanzi": "历",
+        "pinyin": "lì",
+        "meaning": "calendário / história"
+      },
+      {
+        "hanzi": "原",
+        "pinyin": "yuán",
+        "meaning": "origem / planície"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-028",
+    "number": 28,
+    "strokes": 2,
+    "radical": "厶",
+    "pinyin": "sī",
+    "namePt": "Privado / Casulo",
+    "significado": "Particular, ego, algo enrolado",
+    "evolucao": "Pictograma de um casulo de seda ou braço recolhido para si mesmo.",
+    "deducao": "Traz a noção abstrata de particular, ego, algo enrolado, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "去",
+        "pinyin": "qù",
+        "meaning": "ir"
+      },
+      {
+        "hanzi": "参",
+        "pinyin": "cān",
+        "meaning": "participar"
+      },
+      {
+        "hanzi": "私",
+        "pinyin": "sī",
+        "meaning": "privado / pessoal"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-029",
+    "number": 29,
+    "strokes": 2,
+    "radical": "又",
+    "pinyin": "yòu",
+    "namePt": "Mão direita / Novamente",
+    "significado": "Mão agindo, repetição, parceria",
+    "evolucao": "Desenho simplificado da mão direita segurando ou alcançando algo.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a mão direita / novamente (mão agindo, repetição, parceria), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "友",
+        "pinyin": "yǒu",
+        "meaning": "amigo"
+      },
+      {
+        "hanzi": "反",
+        "pinyin": "fǎn",
+        "meaning": "oposto"
+      },
+      {
+        "hanzi": "取",
+        "pinyin": "qǔ",
+        "meaning": "pegar / retirar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-030",
+    "number": 30,
+    "strokes": 3,
+    "radical": "口",
+    "pinyin": "kǒu",
+    "namePt": "Boca",
+    "significado": "Fala, som, comer, beber, aberturas",
+    "evolucao": "Quadrado aberto imitando uma boca falando ou se alimentando.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (fala, som, comer, beber, aberturas), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "吃",
+        "pinyin": "chī",
+        "meaning": "comer"
+      },
+      {
+        "hanzi": "喝",
+        "pinyin": "hē",
+        "meaning": "beber"
+      },
+      {
+        "hanzi": "问",
+        "pinyin": "wèn",
+        "meaning": "perguntar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-031",
+    "number": 31,
+    "strokes": 3,
+    "radical": "囗",
+    "pinyin": "wéi",
+    "namePt": "Cercado / Muro",
+    "significado": "Fronteira fechada, território, cercar",
+    "evolucao": "Quadrado amplo envolvendo outros componentes como muralhas de uma cidade.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a cercado / muro (fronteira fechada, território, cercar) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "国",
+        "pinyin": "guó",
+        "meaning": "país"
+      },
+      {
+        "hanzi": "园",
+        "pinyin": "yuán",
+        "meaning": "jardim / parque"
+      },
+      {
+        "hanzi": "回",
+        "pinyin": "huí",
+        "meaning": "voltar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-032",
+    "number": 32,
+    "strokes": 3,
+    "radical": "土",
+    "pinyin": "tǔ",
+    "namePt": "Terra / Solo",
+    "significado": "Solo, argila, terreno, construções",
+    "evolucao": "Montinho de terra erguido sobre a linha do chão.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de terra / solo (solo, argila, terreno, construções) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "地",
+        "pinyin": "dì",
+        "meaning": "terra / lugar"
+      },
+      {
+        "hanzi": "城",
+        "pinyin": "chéng",
+        "meaning": "cidade"
+      },
+      {
+        "hanzi": "坐",
+        "pinyin": "zuò",
+        "meaning": "sentar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-033",
+    "number": 33,
+    "strokes": 3,
+    "radical": "士",
+    "pinyin": "shì",
+    "namePt": "Erudito / Guerreiro",
+    "significado": "Estudioso, cavaleiro, pessoa instruída",
+    "evolucao": "Machado cerimonial ou figura firme simbolizando autoridade e saber.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (estudioso, cavaleiro, pessoa instruída), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "声",
+        "pinyin": "shēng",
+        "meaning": "som / voz"
+      },
+      {
+        "hanzi": "卖",
+        "pinyin": "mài",
+        "meaning": "vender"
+      },
+      {
+        "hanzi": "吉",
+        "pinyin": "jí",
+        "meaning": "auspicioso"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-034",
+    "number": 34,
+    "strokes": 3,
+    "radical": "夂",
+    "pinyin": "zhǐ",
+    "namePt": "Seguir devagar",
+    "significado": "Caminhar lento, passos atrás",
+    "evolucao": "Pé apontado para baixo indicando marcha vagarosa ou seguir alguém.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a seguir devagar (caminhar lento, passos atrás), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "冬",
+        "pinyin": "dōng",
+        "meaning": "inverno"
+      },
+      {
+        "hanzi": "处",
+        "pinyin": "chù",
+        "meaning": "lugar / lidar"
+      },
+      {
+        "hanzi": "备",
+        "pinyin": "bèi",
+        "meaning": "preparar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-035",
+    "number": 35,
+    "strokes": 3,
+    "radical": "夊",
+    "pinyin": "suī",
+    "namePt": "Caminhar arrastado",
+    "significado": "Andar lento com esforço",
+    "evolucao": "Variante de pé invertido sugerindo passos pesados e pausados.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a caminhar arrastado (andar lento com esforço), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "夏",
+        "pinyin": "xià",
+        "meaning": "verão"
+      },
+      {
+        "hanzi": "复",
+        "pinyin": "fù",
+        "meaning": "repetir / recuperar"
+      },
+      {
+        "hanzi": "俊",
+        "pinyin": "jùn",
+        "meaning": "elegante / talentoso"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-036",
+    "number": 36,
+    "strokes": 3,
+    "radical": "夕",
+    "pinyin": "xī",
+    "namePt": "Anoitecer / Crepúsculo",
+    "significado": "Noite, pôr do sol, lua crescente",
+    "evolucao": "Meia-lua surgindo no céu ao cair da tarde.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de anoitecer / crepúsculo (noite, pôr do sol, lua crescente) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "多",
+        "pinyin": "duō",
+        "meaning": "muito"
+      },
+      {
+        "hanzi": "夜",
+        "pinyin": "yè",
+        "meaning": "noite"
+      },
+      {
+        "hanzi": "梦",
+        "pinyin": "mèng",
+        "meaning": "sonho"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-037",
+    "number": 37,
+    "strokes": 3,
+    "radical": "大",
+    "pinyin": "dà",
+    "namePt": "Grande",
+    "significado": "Grandeza, adulto, amplitude",
+    "evolucao": "Pessoa em pé com os braços e pernas bem abertos mostrando tamanho.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (grandeza, adulto, amplitude), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "天",
+        "pinyin": "tiān",
+        "meaning": "céu / dia"
+      },
+      {
+        "hanzi": "太",
+        "pinyin": "tài",
+        "meaning": "demais"
+      },
+      {
+        "hanzi": "夫",
+        "pinyin": "fū",
+        "meaning": "marido"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-038",
+    "number": 38,
+    "strokes": 3,
+    "radical": "女",
+    "pinyin": "nǚ",
+    "namePt": "Mulher",
+    "significado": "Mulher, mãe, parentesco feminino, beleza",
+    "evolucao": "Silhueta graciosa de uma mulher ajoelhada com os braços cruzados.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (mulher, mãe, parentesco feminino, beleza), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "好",
+        "pinyin": "hǎo",
+        "meaning": "bom"
+      },
+      {
+        "hanzi": "妈",
+        "pinyin": "mā",
+        "meaning": "mãe"
+      },
+      {
+        "hanzi": "她",
+        "pinyin": "tā",
+        "meaning": "ela"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-039",
+    "number": 39,
+    "strokes": 3,
+    "radical": "子",
+    "pinyin": "zǐ",
+    "namePt": "Filho / Criança",
+    "significado": "Criança, descendência, semente",
+    "evolucao": "Bebê envolto em cueiro com a cabeça e os bracinhos erguidos.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (criança, descendência, semente), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "学",
+        "pinyin": "xué",
+        "meaning": "estudar"
+      },
+      {
+        "hanzi": "字",
+        "pinyin": "zì",
+        "meaning": "caractere"
+      },
+      {
+        "hanzi": "孩",
+        "pinyin": "hái",
+        "meaning": "criança"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-040",
+    "number": 40,
+    "strokes": 3,
+    "radical": "宀",
+    "pinyin": "mián",
+    "namePt": "Teto / Casa",
+    "significado": "Lar, abrigo, proteção, interior doméstico",
+    "evolucao": "Desenho de um telhado completo com chaminé cobrindo o interior da casa.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a teto / casa (lar, abrigo, proteção, interior doméstico) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "家",
+        "pinyin": "jiā",
+        "meaning": "família / casa"
+      },
+      {
+        "hanzi": "安",
+        "pinyin": "ān",
+        "meaning": "paz / seguro"
+      },
+      {
+        "hanzi": "客",
+        "pinyin": "kè",
+        "meaning": "convidado"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-041",
+    "number": 41,
+    "strokes": 3,
+    "radical": "寸",
+    "pinyin": "cùn",
+    "namePt": "Polegada / Pulso",
+    "significado": "Medida curta, regra, pulso da mão",
+    "evolucao": "Mão com um traço marcando exatamente a distância do pulso (uma polegada).",
+    "deducao": "Traz a noção abstrata de medida curta, regra, pulso da mão, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "对",
+        "pinyin": "duì",
+        "meaning": "correto"
+      },
+      {
+        "hanzi": "时",
+        "pinyin": "shí",
+        "meaning": "tempo / hora"
+      },
+      {
+        "hanzi": "导",
+        "pinyin": "dǎo",
+        "meaning": "guiar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-042",
+    "number": 42,
+    "strokes": 3,
+    "radical": "小",
+    "variant": "⺌",
+    "pinyin": "xiǎo",
+    "namePt": "Pequeno",
+    "significado": "Pequenez, grãos, detalhes minuciosos",
+    "evolucao": "Três pequenos grãos de areia dispersos simbolizando algo diminuto.",
+    "deducao": "Traz a noção abstrata de pequenez, grãos, detalhes minuciosos, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "少",
+        "pinyin": "shǎo",
+        "meaning": "pouco"
+      },
+      {
+        "hanzi": "尖",
+        "pinyin": "jiān",
+        "meaning": "pontudo"
+      },
+      {
+        "hanzi": "尚",
+        "pinyin": "shàng",
+        "meaning": "ainda / estimar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-043",
+    "number": 43,
+    "strokes": 3,
+    "radical": "尢",
+    "variant": "尣",
+    "pinyin": "wāng",
+    "namePt": "Manco / Curvo",
+    "significado": "Perna curvada, dificuldade, especial",
+    "evolucao": "Pessoa com uma perna dobrada indicando algo incomum ou inclinado.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (perna curvada, dificuldade, especial), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "就",
+        "pinyin": "jiù",
+        "meaning": "então / logo"
+      },
+      {
+        "hanzi": "尤",
+        "pinyin": "yóu",
+        "meaning": "especialmente"
+      },
+      {
+        "hanzi": "尴",
+        "pinyin": "gān",
+        "meaning": "constrangido"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-044",
+    "number": 44,
+    "strokes": 3,
+    "radical": "尸",
+    "pinyin": "shī",
+    "namePt": "Corpo / Abrigo",
+    "significado": "Corpo sentado, tenda, habitação",
+    "evolucao": "Figura reclinada que evoluiu para representar corpo ou telhado lateral.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (corpo sentado, tenda, habitação), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "居",
+        "pinyin": "jū",
+        "meaning": "morar"
+      },
+      {
+        "hanzi": "层",
+        "pinyin": "céng",
+        "meaning": "andar / camada"
+      },
+      {
+        "hanzi": "屋",
+        "pinyin": "wū",
+        "meaning": "quarto / casa"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-045",
+    "number": 45,
+    "strokes": 3,
+    "radical": "屮",
+    "pinyin": "chè",
+    "namePt": "Broto",
+    "significado": "Planta recém-nascida, crescimento inicial",
+    "evolucao": "Pequeno broto com duas folhinhas rompendo a superfície do solo.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de broto (planta recém-nascida, crescimento inicial) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "屯",
+        "pinyin": "tún",
+        "meaning": "estocar / vila"
+      },
+      {
+        "hanzi": "山",
+        "pinyin": "shān",
+        "meaning": "montanha"
+      },
+      {
+        "hanzi": "逆",
+        "pinyin": "nì",
+        "meaning": "contrário"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-046",
+    "number": 46,
+    "strokes": 3,
+    "radical": "山",
+    "pinyin": "shān",
+    "namePt": "Montanha",
+    "significado": "Montanhas, picos, relevo e altitude",
+    "evolucao": "Três picos pontudos desenhando o perfil de uma cordilheira.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de montanha (montanhas, picos, relevo e altitude) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "岁",
+        "pinyin": "suì",
+        "meaning": "ano de idade"
+      },
+      {
+        "hanzi": "岛",
+        "pinyin": "dǎo",
+        "meaning": "ilha"
+      },
+      {
+        "hanzi": "峰",
+        "pinyin": "fēng",
+        "meaning": "pico"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-047",
+    "number": 47,
+    "strokes": 3,
+    "radical": "巛",
+    "variant": "川",
+    "pinyin": "chuān",
+    "namePt": "Rio / Corrente",
+    "significado": "Rios, correntes d'água, fluidez",
+    "evolucao": "Três linhas onduladas retratando um rio caudaloso em movimento.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de rio / corrente (rios, correntes d'água, fluidez) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "川",
+        "pinyin": "chuān",
+        "meaning": "rio / planície"
+      },
+      {
+        "hanzi": "州",
+        "pinyin": "zhōu",
+        "meaning": "estado / província"
+      },
+      {
+        "hanzi": "巡",
+        "pinyin": "xún",
+        "meaning": "patrulhar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-048",
+    "number": 48,
+    "strokes": 3,
+    "radical": "工",
+    "pinyin": "gōng",
+    "namePt": "Trabalho / Ofício",
+    "significado": "Ferramenta, artesanato, trabalho técnico",
+    "evolucao": "Desenho de um esquadro de carpinteiro simbolizando precisão e ofício.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a trabalho / ofício (ferramenta, artesanato, trabalho técnico), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "左",
+        "pinyin": "zuǒ",
+        "meaning": "esquerda"
+      },
+      {
+        "hanzi": "差",
+        "pinyin": "chà",
+        "meaning": "diferença / faltar"
+      },
+      {
+        "hanzi": "巧",
+        "pinyin": "qiǎo",
+        "meaning": "habilidoso"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-049",
+    "number": 49,
+    "strokes": 3,
+    "radical": "己",
+    "variant": "已",
+    "pinyin": "jǐ",
+    "namePt": "Próprio / Si mesmo",
+    "significado": "Identidade própria, enrolar, registro",
+    "evolucao": "Fio de seda enrolado indicando o eu interior ou marca pessoal.",
+    "deducao": "Traz a noção abstrata de identidade própria, enrolar, registro, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "已",
+        "pinyin": "yǐ",
+        "meaning": "já"
+      },
+      {
+        "hanzi": "改",
+        "pinyin": "gǎi",
+        "meaning": "mudar / corrigir"
+      },
+      {
+        "hanzi": "记",
+        "pinyin": "jì",
+        "meaning": "lembrar / anotar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-050",
+    "number": 50,
+    "strokes": 3,
+    "radical": "巾",
+    "pinyin": "jīn",
+    "namePt": "Pano / Lenço",
+    "significado": "Tecidos, bandeiras, chapéus e vestes",
+    "evolucao": "Um pedaço de tecido pendurado em um suporte horizontal.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a pano / lenço (tecidos, bandeiras, chapéus e vestes) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "市",
+        "pinyin": "shì",
+        "meaning": "cidade / mercado"
+      },
+      {
+        "hanzi": "布",
+        "pinyin": "bù",
+        "meaning": "tecido"
+      },
+      {
+        "hanzi": "帮",
+        "pinyin": "bāng",
+        "meaning": "ajudar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-051",
+    "number": 51,
+    "strokes": 3,
+    "radical": "干",
+    "pinyin": "gān",
+    "namePt": "Escudo / Seco",
+    "significado": "Defesa, tronco, seco, intervir",
+    "evolucao": "Pictograma de um escudo bifurcado usado para proteção antiga.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a escudo / seco (defesa, tronco, seco, intervir) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "平",
+        "pinyin": "píng",
+        "meaning": "plano / paz"
+      },
+      {
+        "hanzi": "年",
+        "pinyin": "nián",
+        "meaning": "ano"
+      },
+      {
+        "hanzi": "幸",
+        "pinyin": "xìng",
+        "meaning": "sorte / feliz"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-052",
+    "number": 52,
+    "strokes": 3,
+    "radical": "幺",
+    "pinyin": "yāo",
+    "namePt": "Fio fino / Minúsculo",
+    "significado": "Pequeno, jovem, fios torcidos",
+    "evolucao": "Dois pequenos casulos ligados por um fio delicado de seda.",
+    "deducao": "Traz a noção abstrata de pequeno, jovem, fios torcidos, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "幼",
+        "pinyin": "yòu",
+        "meaning": "jovem / infantil"
+      },
+      {
+        "hanzi": "几",
+        "pinyin": "jǐ",
+        "meaning": "quantos"
+      },
+      {
+        "hanzi": "幽",
+        "pinyin": "yōu",
+        "meaning": "tranquilo / remoto"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-053",
+    "number": 53,
+    "strokes": 3,
+    "radical": "广",
+    "pinyin": "guǎng",
+    "namePt": "Abrigo / Galpão",
+    "significado": "Edifícios amplos, lojas, espaços cobertos",
+    "evolucao": "Telhado inclinado apoiado em uma parede lateral formando um galpão aberto.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a abrigo / galpão (edifícios amplos, lojas, espaços cobertos) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "店",
+        "pinyin": "diàn",
+        "meaning": "loja"
+      },
+      {
+        "hanzi": "床",
+        "pinyin": "chuáng",
+        "meaning": "cama"
+      },
+      {
+        "hanzi": "座",
+        "pinyin": "zuò",
+        "meaning": "assento"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-054",
+    "number": 54,
+    "strokes": 3,
+    "radical": "廴",
+    "pinyin": "yǐn",
+    "namePt": "Passo longo",
+    "significado": "Caminhada extensa, estender, construir",
+    "evolucao": "Traço alongado na base simbolizando uma longa jornada contínua.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a passo longo (caminhada extensa, estender, construir), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "建",
+        "pinyin": "jiàn",
+        "meaning": "construir"
+      },
+      {
+        "hanzi": "延",
+        "pinyin": "yán",
+        "meaning": "estender / adiar"
+      },
+      {
+        "hanzi": "廷",
+        "pinyin": "tíng",
+        "meaning": "corte imperial"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-055",
+    "number": 55,
+    "strokes": 3,
+    "radical": "廾",
+    "pinyin": "gǒng",
+    "namePt": "Duas mãos unidas",
+    "significado": "Segurar com ambas as mãos, oferecer",
+    "evolucao": "Par de mãos erguidas juntas sustentando um objeto de respeito.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a duas mãos unidas (segurar com ambas as mãos, oferecer), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "开",
+        "pinyin": "kāi",
+        "meaning": "abrir"
+      },
+      {
+        "hanzi": "弄",
+        "pinyin": "nòng",
+        "meaning": "fazer / mexer"
+      },
+      {
+        "hanzi": "弃",
+        "pinyin": "qì",
+        "meaning": "abandonar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-056",
+    "number": 56,
+    "strokes": 3,
+    "radical": "弋",
+    "pinyin": "yì",
+    "namePt": "Flecha com corda",
+    "significado": "Caça antiga, estaca, estilo",
+    "evolucao": "Pequena lança ou flecha amarrada a um fio para caça de aves.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a flecha com corda (caça antiga, estaca, estilo) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "式",
+        "pinyin": "shì",
+        "meaning": "estilo / modelo"
+      },
+      {
+        "hanzi": "武",
+        "pinyin": "wǔ",
+        "meaning": "marcial"
+      },
+      {
+        "hanzi": "代",
+        "pinyin": "dài",
+        "meaning": "geração / substituir"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-057",
+    "number": 57,
+    "strokes": 3,
+    "radical": "弓",
+    "pinyin": "gōng",
+    "namePt": "Arco",
+    "significado": "Arco de flecha, tensão, curvatura",
+    "evolucao": "Desenho claro de um arco composto envergado pronto para disparo.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a arco (arco de flecha, tensão, curvatura) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "张",
+        "pinyin": "zhāng",
+        "meaning": "abrir / classificador"
+      },
+      {
+        "hanzi": "引",
+        "pinyin": "yǐn",
+        "meaning": "atrair / guiar"
+      },
+      {
+        "hanzi": "强",
+        "pinyin": "qiáng",
+        "meaning": "forte"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-058",
+    "number": 58,
+    "strokes": 3,
+    "radical": "彐",
+    "variant": "彑",
+    "pinyin": "jì",
+    "namePt": "Focinho de porco",
+    "significado": "Cabeça animal, segurar, registrar",
+    "evolucao": "Originalmente o perfil de uma cabeça de javali ou mão segurando pincel.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de focinho de porco (cabeça animal, segurar, registrar) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "录",
+        "pinyin": "lù",
+        "meaning": "gravar / registrar"
+      },
+      {
+        "hanzi": "归",
+        "pinyin": "guī",
+        "meaning": "retornar"
+      },
+      {
+        "hanzi": "雪",
+        "pinyin": "xuě",
+        "meaning": "neve"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-059",
+    "number": 59,
+    "strokes": 3,
+    "radical": "彡",
+    "pinyin": "shān",
+    "namePt": "Plumas / Traços",
+    "significado": "Decoração, sombra, cabelos, brilho",
+    "evolucao": "Três pinceladas diagonais representando penas, pelos ou raios de luz.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a plumas / traços (decoração, sombra, cabelos, brilho) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "形",
+        "pinyin": "xíng",
+        "meaning": "forma"
+      },
+      {
+        "hanzi": "彩",
+        "pinyin": "cǎi",
+        "meaning": "colorido"
+      },
+      {
+        "hanzi": "影",
+        "pinyin": "yǐng",
+        "meaning": "sombra / filme"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-060",
+    "number": 60,
+    "strokes": 3,
+    "radical": "彳",
+    "pinyin": "chì",
+    "namePt": "Passo curto",
+    "significado": "Caminhar, ruas, movimento gradual",
+    "evolucao": "Metade esquerda de uma encruzilhada simbolizando dar um passo adiante.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a passo curto (caminhar, ruas, movimento gradual), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "很",
+        "pinyin": "hěn",
+        "meaning": "muito"
+      },
+      {
+        "hanzi": "行",
+        "pinyin": "xíng",
+        "meaning": "andar / funcionar"
+      },
+      {
+        "hanzi": "得",
+        "pinyin": "dé",
+        "meaning": "obter"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-061",
+    "number": 61,
+    "strokes": 4,
+    "radical": "心",
+    "variant": "忄",
+    "pinyin": "xīn",
+    "namePt": "Coração / Mente",
+    "significado": "Emoções, pensamentos, psicologia",
+    "evolucao": "Órgão do coração; na esquerda assume forma vertical 忄 e na base ⺗.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (emoções, pensamentos, psicologia), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "想",
+        "pinyin": "xiǎng",
+        "meaning": "pensar"
+      },
+      {
+        "hanzi": "情",
+        "pinyin": "qíng",
+        "meaning": "sentimento"
+      },
+      {
+        "hanzi": "快",
+        "pinyin": "kuài",
+        "meaning": "rápido / feliz"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-062",
+    "number": 62,
+    "strokes": 4,
+    "radical": "戈",
+    "pinyin": "gē",
+    "namePt": "Alabarda / Lança",
+    "significado": "Guerra, defesa, armas antigas",
+    "evolucao": "Pictograma de uma lança de bronze chinesa com lâmina transversal.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a alabarda / lança (guerra, defesa, armas antigas) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "我",
+        "pinyin": "wǒ",
+        "meaning": "eu"
+      },
+      {
+        "hanzi": "战",
+        "pinyin": "zhàn",
+        "meaning": "guerra / batalha"
+      },
+      {
+        "hanzi": "成",
+        "pinyin": "chéng",
+        "meaning": "tornar-se"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-063",
+    "number": 63,
+    "strokes": 4,
+    "radical": "户",
+    "pinyin": "hù",
+    "namePt": "Porta simples",
+    "significado": "Porta de casa, lar, família",
+    "evolucao": "Desenho de uma folha única de porta de madeira com dobradiça.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a porta simples (porta de casa, lar, família) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "房",
+        "pinyin": "fáng",
+        "meaning": "casa / quarto"
+      },
+      {
+        "hanzi": "所",
+        "pinyin": "suǒ",
+        "meaning": "lugar"
+      },
+      {
+        "hanzi": "扇",
+        "pinyin": "shàn",
+        "meaning": "leque / folha de porta"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-064",
+    "number": 64,
+    "strokes": 4,
+    "radical": "手",
+    "variant": "扌",
+    "pinyin": "shǒu",
+    "namePt": "Mão",
+    "significado": "Ações manuais, segurar, empurrar, criar",
+    "evolucao": "Mão aberta com cinco dedos; na esquerda torna-se a forma ágil 扌.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a mão (ações manuais, segurar, empurrar, criar), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "打",
+        "pinyin": "dǎ",
+        "meaning": "bater / jogar"
+      },
+      {
+        "hanzi": "找",
+        "pinyin": "zhǎo",
+        "meaning": "procurar"
+      },
+      {
+        "hanzi": "拿",
+        "pinyin": "ná",
+        "meaning": "pegar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-065",
+    "number": 65,
+    "strokes": 4,
+    "radical": "支",
+    "pinyin": "zhī",
+    "namePt": "Ramo / Apoiar",
+    "significado": "Ramo de bambu, suporte, filial, pagar",
+    "evolucao": "Mão segurando um galho fino de bambu simbolizando apoio e ramificação.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de ramo / apoiar (ramo de bambu, suporte, filial, pagar) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "枝",
+        "pinyin": "zhī",
+        "meaning": "galho"
+      },
+      {
+        "hanzi": "技",
+        "pinyin": "jì",
+        "meaning": "técnica"
+      },
+      {
+        "hanzi": "鼓",
+        "pinyin": "gǔ",
+        "meaning": "tambor"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-066",
+    "number": 66,
+    "strokes": 4,
+    "radical": "攴",
+    "variant": "攵",
+    "pinyin": "pū",
+    "namePt": "Bater de leve",
+    "significado": "Ação com vara, ensinar, governar",
+    "evolucao": "Mão segurando uma pequena vara; quase sempre aparece na direita como 攵.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a bater de leve (ação com vara, ensinar, governar), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "教",
+        "pinyin": "jiāo",
+        "meaning": "ensinar"
+      },
+      {
+        "hanzi": "放",
+        "pinyin": "fàng",
+        "meaning": "colocar / soltar"
+      },
+      {
+        "hanzi": "改",
+        "pinyin": "gǎi",
+        "meaning": "alterar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-067",
+    "number": 67,
+    "strokes": 4,
+    "radical": "文",
+    "pinyin": "wén",
+    "namePt": "Escrita / Cultura",
+    "significado": "Texto, padrão, cultura, civilização",
+    "evolucao": "Originalmente o desenho de tatuagens ou padrões cruzados no peito.",
+    "deducao": "Traz a noção abstrata de texto, padrão, cultura, civilização, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "文",
+        "pinyin": "wén",
+        "meaning": "texto / língua"
+      },
+      {
+        "hanzi": "刘",
+        "pinyin": "liú",
+        "meaning": "sobrenome Liu"
+      },
+      {
+        "hanzi": "斑",
+        "pinyin": "bān",
+        "meaning": "mancha / listra"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-068",
+    "number": 68,
+    "strokes": 4,
+    "radical": "斗",
+    "pinyin": "dǒu",
+    "namePt": "Concha de medida",
+    "significado": "Medida de grãos, capacidade, luta",
+    "evolucao": "Pictograma de uma concha de madeira com cabo usada para medir cereais.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a concha de medida (medida de grãos, capacidade, luta) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "料",
+        "pinyin": "liào",
+        "meaning": "material / ingrediente"
+      },
+      {
+        "hanzi": "斜",
+        "pinyin": "xié",
+        "meaning": "inclinado"
+      },
+      {
+        "hanzi": "科",
+        "pinyin": "kē",
+        "meaning": "ciência / disciplina"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-069",
+    "number": 69,
+    "strokes": 4,
+    "radical": "斤",
+    "pinyin": "jīn",
+    "namePt": "Machado / Meio quilo",
+    "significado": "Machado, corte, unidade de peso",
+    "evolucao": "Perfil de um machado antigo de lâmina curva e cabo de madeira.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a machado / meio quilo (machado, corte, unidade de peso) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "新",
+        "pinyin": "xīn",
+        "meaning": "novo"
+      },
+      {
+        "hanzi": "近",
+        "pinyin": "jìn",
+        "meaning": "perto"
+      },
+      {
+        "hanzi": "断",
+        "pinyin": "duàn",
+        "meaning": "quebrar / interromper"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-070",
+    "number": 70,
+    "strokes": 4,
+    "radical": "方",
+    "pinyin": "fāng",
+    "namePt": "Direção / Quadrado",
+    "significado": "Direção, método, região, bandeira",
+    "evolucao": "Originalmente dois barcos lado a lado ou um arado marcando direções.",
+    "deducao": "Traz a noção abstrata de direção, método, região, bandeira, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "旅",
+        "pinyin": "lǚ",
+        "meaning": "viajar"
+      },
+      {
+        "hanzi": "旁",
+        "pinyin": "páng",
+        "meaning": "ao lado"
+      },
+      {
+        "hanzi": "族",
+        "pinyin": "zú",
+        "meaning": "etnia / clã"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-071",
+    "number": 71,
+    "strokes": 4,
+    "radical": "无",
+    "variant": "旡",
+    "pinyin": "wú",
+    "namePt": "Nada / Sem",
+    "significado": "Ausência, negação, falta",
+    "evolucao": "Pessoa dançando em ritual pedindo chuva, evoluído para a ideia de vazio.",
+    "deducao": "Traz a noção abstrata de ausência, negação, falta, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "既",
+        "pinyin": "jì",
+        "meaning": "já que"
+      },
+      {
+        "hanzi": "无",
+        "pinyin": "wú",
+        "meaning": "sem / inexistente"
+      },
+      {
+        "hanzi": "芜",
+        "pinyin": "wú",
+        "meaning": "mato crescido"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-072",
+    "number": 72,
+    "strokes": 4,
+    "radical": "日",
+    "pinyin": "rì",
+    "namePt": "Sol / Dia",
+    "significado": "Sol, luz, tempo, dias, clima",
+    "evolucao": "Disco solar originalmente redondo com um ponto central indicando brilho.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de sol / dia (sol, luz, tempo, dias, clima) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "明",
+        "pinyin": "míng",
+        "meaning": "claro / amanhã"
+      },
+      {
+        "hanzi": "早",
+        "pinyin": "zǎo",
+        "meaning": "cedo"
+      },
+      {
+        "hanzi": "晴",
+        "pinyin": "qíng",
+        "meaning": "ensolarado"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-073",
+    "number": 73,
+    "strokes": 4,
+    "radical": "曰",
+    "pinyin": "yuē",
+    "namePt": "Dizer / Falar",
+    "significado": "Fala clássica, pronunciar, expressão",
+    "evolucao": "Boca aberta com um pequeno traço indicando o ar saindo ao falar.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a dizer / falar (fala clássica, pronunciar, expressão), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "最",
+        "pinyin": "zuì",
+        "meaning": "mais (superlativo)"
+      },
+      {
+        "hanzi": "书",
+        "pinyin": "shū",
+        "meaning": "livro"
+      },
+      {
+        "hanzi": "曾",
+        "pinyin": "céng",
+        "meaning": "já (passado)"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-074",
+    "number": 74,
+    "strokes": 4,
+    "radical": "月",
+    "pinyin": "yuè",
+    "namePt": "Lua / Carne",
+    "significado": "Lua, meses, tempo ou partes do corpo (肉)",
+    "evolucao": "Crescente lunar; quando na esquerda de órgãos corporais deriva de 肉 (carne).",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de lua / carne (lua, meses, tempo ou partes do corpo (肉)) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "朋",
+        "pinyin": "péng",
+        "meaning": "amigo"
+      },
+      {
+        "hanzi": "期",
+        "pinyin": "qī",
+        "meaning": "período"
+      },
+      {
+        "hanzi": "胖",
+        "pinyin": "pàng",
+        "meaning": "gordo"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-075",
+    "number": 75,
+    "strokes": 4,
+    "radical": "木",
+    "pinyin": "mù",
+    "namePt": "Árvore / Madeira",
+    "significado": "Árvores, plantas, móveis, estruturas",
+    "evolucao": "Tronco vertical com galhos erguidos no topo e raízes firmes na base.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de árvore / madeira (árvores, plantas, móveis, estruturas) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "林",
+        "pinyin": "lín",
+        "meaning": "bosque"
+      },
+      {
+        "hanzi": "树",
+        "pinyin": "shù",
+        "meaning": "árvore"
+      },
+      {
+        "hanzi": "桌",
+        "pinyin": "zhuō",
+        "meaning": "mesa"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-076",
+    "number": 76,
+    "strokes": 4,
+    "radical": "欠",
+    "pinyin": "qiàn",
+    "namePt": "Bocejar / Faltar",
+    "significado": "Respiração, desejo, falta, dívida",
+    "evolucao": "Pessoa com a boca bem aberta bocejando ou expirando ar.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (respiração, desejo, falta, dívida), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "欢",
+        "pinyin": "huān",
+        "meaning": "alegre"
+      },
+      {
+        "hanzi": "歌",
+        "pinyin": "gē",
+        "meaning": "canção"
+      },
+      {
+        "hanzi": "次",
+        "pinyin": "cì",
+        "meaning": "vez"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-077",
+    "number": 77,
+    "strokes": 4,
+    "radical": "止",
+    "pinyin": "zhǐ",
+    "namePt": "Parar / Pé",
+    "significado": "Parada, pegada, movimento dos pés",
+    "evolucao": "Pictograma de um pé com dedos voltados para frente indicando marcha ou pausa.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a parar / pé (parada, pegada, movimento dos pés), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "正",
+        "pinyin": "zhèng",
+        "meaning": "correto / reto"
+      },
+      {
+        "hanzi": "步",
+        "pinyin": "bù",
+        "meaning": "passo"
+      },
+      {
+        "hanzi": "岁",
+        "pinyin": "suì",
+        "meaning": "idade"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-078",
+    "number": 78,
+    "strokes": 4,
+    "radical": "歹",
+    "variant": "歺",
+    "pinyin": "dǎi",
+    "namePt": "Osso quebrado / Mau",
+    "significado": "Morte, restos, perigo, declínio",
+    "evolucao": "Desenho de ossos fragmentados evocando fim da vida ou algo nocivo.",
+    "deducao": "Traz a noção abstrata de morte, restos, perigo, declínio, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "死",
+        "pinyin": "sǐ",
+        "meaning": "morrer"
+      },
+      {
+        "hanzi": "残",
+        "pinyin": "cán",
+        "meaning": "restante / incompleto"
+      },
+      {
+        "hanzi": "殊",
+        "pinyin": "shū",
+        "meaning": "especial"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-079",
+    "number": 79,
+    "strokes": 4,
+    "radical": "殳",
+    "pinyin": "shū",
+    "namePt": "Bastão / Arma",
+    "significado": "Golpear, lança de bambu, ação firme",
+    "evolucao": "Mão segurando uma haste longa usada como arma ou ferramenta.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a bastão / arma (golpear, lança de bambu, ação firme), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "段",
+        "pinyin": "duàn",
+        "meaning": "trecho / etapa"
+      },
+      {
+        "hanzi": "没",
+        "pinyin": "méi",
+        "meaning": "não ter"
+      },
+      {
+        "hanzi": "杀",
+        "pinyin": "shā",
+        "meaning": "matar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-080",
+    "number": 80,
+    "strokes": 4,
+    "radical": "毋",
+    "variant": "母",
+    "pinyin": "wú",
+    "namePt": "Não fazer / Mãe",
+    "significado": "Proibição (毋) ou maternidade (母)",
+    "evolucao": "Mulher com um traço cruzado (proibir) ou dois pontos (amamentar — 母).",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (proibição (毋) ou maternidade (母)), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "母",
+        "pinyin": "mǔ",
+        "meaning": "mãe"
+      },
+      {
+        "hanzi": "每",
+        "pinyin": "měi",
+        "meaning": "cada"
+      },
+      {
+        "hanzi": "毒",
+        "pinyin": "dú",
+        "meaning": "veneno"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-081",
+    "number": 81,
+    "strokes": 4,
+    "radical": "比",
+    "pinyin": "bǐ",
+    "namePt": "Comparar",
+    "significado": "Comparação, alinhamento, lado a lado",
+    "evolucao": "Duas figuras lado a lado voltadas na mesma direção para serem comparadas.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a comparar (comparação, alinhamento, lado a lado), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "比",
+        "pinyin": "bǐ",
+        "meaning": "comparar"
+      },
+      {
+        "hanzi": "毕",
+        "pinyin": "bì",
+        "meaning": "concluir / graduar"
+      },
+      {
+        "hanzi": "皆",
+        "pinyin": "jiē",
+        "meaning": "todos"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-082",
+    "number": 82,
+    "strokes": 4,
+    "radical": "毛",
+    "pinyin": "máo",
+    "namePt": "Pelo / Pena",
+    "significado": "Pelos, lã, penas, superfície macia",
+    "evolucao": "Desenho de três tufos de pelos ou penas delicadas sobre uma haste.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de pelo / pena (pelos, lã, penas, superfície macia) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "笔",
+        "pinyin": "bǐ",
+        "meaning": "caneta / pincel"
+      },
+      {
+        "hanzi": "毯",
+        "pinyin": "tǎn",
+        "meaning": "tapete / cobertor"
+      },
+      {
+        "hanzi": "毫",
+        "pinyin": "háo",
+        "meaning": "mínimo / pelo fino"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-083",
+    "number": 83,
+    "strokes": 4,
+    "radical": "氏",
+    "pinyin": "shì",
+    "namePt": "Clã / Família",
+    "significado": "Sobrenome, linhagem, título familiar",
+    "evolucao": "Forma de uma raiz ou bandeira de clã simbolizando ancestralidade.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (sobrenome, linhagem, título familiar), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "民",
+        "pinyin": "mín",
+        "meaning": "povo"
+      },
+      {
+        "hanzi": "纸",
+        "pinyin": "zhǐ",
+        "meaning": "papel"
+      },
+      {
+        "hanzi": "昏",
+        "pinyin": "hūn",
+        "meaning": "crepúsculo / tonto"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-084",
+    "number": 84,
+    "strokes": 4,
+    "radical": "气",
+    "pinyin": "qì",
+    "namePt": "Ar / Vapor",
+    "significado": "Ar, gás, clima, energia vital",
+    "evolucao": "Três linhas horizontais onduladas representando vapor subindo ao céu.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de ar / vapor (ar, gás, clima, energia vital) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "气",
+        "pinyin": "qì",
+        "meaning": "ar / energia"
+      },
+      {
+        "hanzi": "氧",
+        "pinyin": "yǎng",
+        "meaning": "oxigênio"
+      },
+      {
+        "hanzi": "氛",
+        "pinyin": "fēn",
+        "meaning": "atmosfera"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-085",
+    "number": 85,
+    "strokes": 4,
+    "radical": "水",
+    "variant": "氵",
+    "pinyin": "shuǐ",
+    "namePt": "Água",
+    "significado": "Água, líquidos, rios, mares, limpeza",
+    "evolucao": "Fluxo de rio central com gotículas; na esquerda simplifica-se para 氵.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de água (água, líquidos, rios, mares, limpeza) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "海",
+        "pinyin": "hǎi",
+        "meaning": "mar"
+      },
+      {
+        "hanzi": "清",
+        "pinyin": "qīng",
+        "meaning": "claro / limpo"
+      },
+      {
+        "hanzi": "洗",
+        "pinyin": "xǐ",
+        "meaning": "lavar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-086",
+    "number": 86,
+    "strokes": 4,
+    "radical": "火",
+    "variant": "灬",
+    "pinyin": "huǒ",
+    "namePt": "Fogo",
+    "significado": "Fogo, calor, cozimento, luz intensa",
+    "evolucao": "Chamas erguendo-se com faíscas; na base assume a forma de quatro brasas 灬.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de fogo (fogo, calor, cozimento, luz intensa) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "热",
+        "pinyin": "rè",
+        "meaning": "quente"
+      },
+      {
+        "hanzi": "灯",
+        "pinyin": "dēng",
+        "meaning": "lâmpada"
+      },
+      {
+        "hanzi": "烧",
+        "pinyin": "shāo",
+        "meaning": "queimar / cozinhar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-087",
+    "number": 87,
+    "strokes": 4,
+    "radical": "爪",
+    "variant": "爫",
+    "pinyin": "zhǎo",
+    "namePt": "Garra / Mão de cima",
+    "significado": "Agarrar por cima, garras de aves",
+    "evolucao": "Mão voltada para baixo segurando algo; no topo dos caracteres vira 爫.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a garra / mão de cima (agarrar por cima, garras de aves), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "爱",
+        "pinyin": "ài",
+        "meaning": "amar"
+      },
+      {
+        "hanzi": "爬",
+        "pinyin": "pá",
+        "meaning": "escalar / engatinhar"
+      },
+      {
+        "hanzi": "采",
+        "pinyin": "cǎi",
+        "meaning": "colher"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-088",
+    "number": 88,
+    "strokes": 4,
+    "radical": "父",
+    "pinyin": "fù",
+    "namePt": "Pai",
+    "significado": "Pai, autoridade paterna, ancião",
+    "evolucao": "Mão segurando um machado ou bastão de liderança familiar.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (pai, autoridade paterna, ancião), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "爸",
+        "pinyin": "bà",
+        "meaning": "papai"
+      },
+      {
+        "hanzi": "爷",
+        "pinyin": "yé",
+        "meaning": "avô"
+      },
+      {
+        "hanzi": "斧",
+        "pinyin": "fǔ",
+        "meaning": "machado"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-089",
+    "number": 89,
+    "strokes": 4,
+    "radical": "爻",
+    "pinyin": "yáo",
+    "namePt": "Linhas cruzadas",
+    "significado": "Mistura, hexagramas do I Ching, troca",
+    "evolucao": "Duas cruzes empilhadas retratando varetas de adivinhação sobrepostas.",
+    "deducao": "Traz a noção abstrata de mistura, hexagramas do i ching, troca, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "爽",
+        "pinyin": "shuǎng",
+        "meaning": "refrescante / franco"
+      },
+      {
+        "hanzi": "尔",
+        "pinyin": "ěr",
+        "meaning": "tu (clássico)"
+      },
+      {
+        "hanzi": "驳",
+        "pinyin": "bó",
+        "meaning": "refutar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-090",
+    "number": 90,
+    "strokes": 4,
+    "radical": "爿",
+    "variant": "丬",
+    "pinyin": "qiáng",
+    "namePt": "Metade de tronco",
+    "significado": "Tábua de madeira esquerda, parede, cama",
+    "evolucao": "Metade esquerda de uma árvore partida ao meio usada como prancha.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a metade de tronco (tábua de madeira esquerda, parede, cama) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "壮",
+        "pinyin": "zhuàng",
+        "meaning": "forte / robusto"
+      },
+      {
+        "hanzi": "装",
+        "pinyin": "zhuāng",
+        "meaning": "vestir / instalar"
+      },
+      {
+        "hanzi": "墙",
+        "pinyin": "qiáng",
+        "meaning": "parede"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-091",
+    "number": 91,
+    "strokes": 4,
+    "radical": "片",
+    "pinyin": "piàn",
+    "namePt": "Fatia / Lâmina",
+    "significado": "Fatia fina, cartão, placa, pedaço",
+    "evolucao": "Metade direita de uma madeira fatiada em lâmina delgada.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a fatia / lâmina (fatia fina, cartão, placa, pedaço) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "版",
+        "pinyin": "bǎn",
+        "meaning": "edição"
+      },
+      {
+        "hanzi": "牌",
+        "pinyin": "pái",
+        "meaning": "placa / carta"
+      },
+      {
+        "hanzi": "片",
+        "pinyin": "piàn",
+        "meaning": "fatia / filme"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-092",
+    "number": 92,
+    "strokes": 4,
+    "radical": "牙",
+    "pinyin": "yá",
+    "namePt": "Presa / Dente",
+    "significado": "Dentes molares, presas, brotos",
+    "evolucao": "Desenho de dentes superiores e inferiores encaixados entre si.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (dentes molares, presas, brotos), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "芽",
+        "pinyin": "yá",
+        "meaning": "broto"
+      },
+      {
+        "hanzi": "雅",
+        "pinyin": "yǎ",
+        "meaning": "elegante"
+      },
+      {
+        "hanzi": "穿",
+        "pinyin": "chuān",
+        "meaning": "vestir / perfurar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-093",
+    "number": 93,
+    "strokes": 4,
+    "radical": "牛",
+    "variant": "牜",
+    "pinyin": "niú",
+    "namePt": "Boi / Gado",
+    "significado": "Gado, agricultura, força, objetos especiais",
+    "evolucao": "Cabeça de boi vista de frente destacando os dois chifres curvados.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de boi / gado (gado, agricultura, força, objetos especiais) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "物",
+        "pinyin": "wù",
+        "meaning": "coisa / objeto"
+      },
+      {
+        "hanzi": "特",
+        "pinyin": "tè",
+        "meaning": "especial"
+      },
+      {
+        "hanzi": "牧",
+        "pinyin": "mù",
+        "meaning": "pastorear"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-094",
+    "number": 94,
+    "strokes": 4,
+    "radical": "犬",
+    "variant": "犭",
+    "pinyin": "quǎn",
+    "namePt": "Cão / Animal",
+    "significado": "Cães, mamíferos, instinto animal",
+    "evolucao": "Cão de perfil; na lateral esquerda aparece sempre como 犭.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de cão / animal (cães, mamíferos, instinto animal) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "狗",
+        "pinyin": "gǒu",
+        "meaning": "cachorro"
+      },
+      {
+        "hanzi": "猫",
+        "pinyin": "māo",
+        "meaning": "gato"
+      },
+      {
+        "hanzi": "独",
+        "pinyin": "dú",
+        "meaning": "sozinho"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-095",
+    "number": 95,
+    "strokes": 5,
+    "radical": "玄",
+    "pinyin": "xuán",
+    "namePt": "Profundo / Misterioso",
+    "significado": "Escuro, sutil, misterioso, filosófico",
+    "evolucao": "Fios de seda tingidos em tom profundo quase negro simbolizando mistério.",
+    "deducao": "Traz a noção abstrata de escuro, sutil, misterioso, filosófico, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "率",
+        "pinyin": "lǜ",
+        "meaning": "taxa / liderar"
+      },
+      {
+        "hanzi": "弦",
+        "pinyin": "xián",
+        "meaning": "corda de instrumento"
+      },
+      {
+        "hanzi": "畜",
+        "pinyin": "chù",
+        "meaning": "gado / criar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-096",
+    "number": 96,
+    "strokes": 5,
+    "radical": "玉",
+    "variant": "王",
+    "pinyin": "yù",
+    "namePt": "Jade / Joia",
+    "significado": "Pedras preciosas, beleza, nobreza",
+    "evolucao": "Três placas de jade atravessadas por um cordão; na esquerda perde o ponto (王).",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a jade / joia (pedras preciosas, beleza, nobreza) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "玩",
+        "pinyin": "wán",
+        "meaning": "brincar"
+      },
+      {
+        "hanzi": "现",
+        "pinyin": "xiàn",
+        "meaning": "atual / aparecer"
+      },
+      {
+        "hanzi": "班",
+        "pinyin": "bān",
+        "meaning": "turma / turno"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-097",
+    "number": 97,
+    "strokes": 5,
+    "radical": "瓜",
+    "pinyin": "guā",
+    "namePt": "Melão / Cabaça",
+    "significado": "Frutos rasteiros, melões, abóboras",
+    "evolucao": "Fruto pendurado entre as vinhas curvas de uma planta trepadeira.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de melão / cabaça (frutos rasteiros, melões, abóboras) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "瓜",
+        "pinyin": "guā",
+        "meaning": "melão"
+      },
+      {
+        "hanzi": "瓢",
+        "pinyin": "piáo",
+        "meaning": "concha de cabaça"
+      },
+      {
+        "hanzi": "孤",
+        "pinyin": "gū",
+        "meaning": "solitário / órfão"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-098",
+    "number": 98,
+    "strokes": 5,
+    "radical": "瓦",
+    "pinyin": "wǎ",
+    "namePt": "Telha / Cerâmica",
+    "significado": "Telhas de barro, jarros, cerâmica",
+    "evolucao": "Duas telhas curvas de argila encaixadas no telhado.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a telha / cerâmica (telhas de barro, jarros, cerâmica) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "瓶",
+        "pinyin": "píng",
+        "meaning": "garrafa"
+      },
+      {
+        "hanzi": "瓷",
+        "pinyin": "cí",
+        "meaning": "porcelana"
+      },
+      {
+        "hanzi": "砖",
+        "pinyin": "zhuān",
+        "meaning": "tijolo"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-099",
+    "number": 99,
+    "strokes": 5,
+    "radical": "甘",
+    "pinyin": "gān",
+    "namePt": "Doce",
+    "significado": "Doçura, prazer, boa vontade",
+    "evolucao": "Uma boca contendo algo saboroso no centro.",
+    "deducao": "Traz a noção abstrata de doçura, prazer, boa vontade, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "甜",
+        "pinyin": "tián",
+        "meaning": "doce"
+      },
+      {
+        "hanzi": "甚",
+        "pinyin": "shèn",
+        "meaning": "extremamente"
+      },
+      {
+        "hanzi": "某",
+        "pinyin": "mǒu",
+        "meaning": "certo / algum"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-100",
+    "number": 100,
+    "strokes": 5,
+    "radical": "生",
+    "pinyin": "shēng",
+    "namePt": "Nascer / Vida",
+    "significado": "Nascimento, vida, crescimento, estudante",
+    "evolucao": "Planta jovem brotando vigorosamente da linha do solo.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de nascer / vida (nascimento, vida, crescimento, estudante) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "生",
+        "pinyin": "shēng",
+        "meaning": "nascer / vida"
+      },
+      {
+        "hanzi": "产",
+        "pinyin": "chǎn",
+        "meaning": "produzir"
+      },
+      {
+        "hanzi": "星",
+        "pinyin": "xīng",
+        "meaning": "estrela"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-101",
+    "number": 101,
+    "strokes": 5,
+    "radical": "用",
+    "pinyin": "yòng",
+    "namePt": "Usar",
+    "significado": "Uso, utilidade, aplicação prática",
+    "evolucao": "Pictograma de um balde ou cerca estruturada pronta para uso diário.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a usar (uso, utilidade, aplicação prática), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "用",
+        "pinyin": "yòng",
+        "meaning": "usar"
+      },
+      {
+        "hanzi": "甩",
+        "pinyin": "shuǎi",
+        "meaning": "balançar / descartar"
+      },
+      {
+        "hanzi": "庸",
+        "pinyin": "yōng",
+        "meaning": "comum"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-102",
+    "number": 102,
+    "strokes": 5,
+    "radical": "田",
+    "pinyin": "tián",
+    "namePt": "Campo / Lavoura",
+    "significado": "Campos cultivados, agricultura, território",
+    "evolucao": "Terreno agrícola visto de cima dividido em quatro lotes regulares.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de campo / lavoura (campos cultivados, agricultura, território) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "男",
+        "pinyin": "nán",
+        "meaning": "homem"
+      },
+      {
+        "hanzi": "画",
+        "pinyin": "huà",
+        "meaning": "pintura"
+      },
+      {
+        "hanzi": "留",
+        "pinyin": "liú",
+        "meaning": "ficar / guardar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-103",
+    "number": 103,
+    "strokes": 5,
+    "radical": "疋",
+    "variant": "⺪",
+    "pinyin": "pǐ",
+    "namePt": "Rolo de tecido / Pé",
+    "significado": "Tecidos, movimento, pares",
+    "evolucao": "Originalmente um pé em movimento ou rolo padrão de pano.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a rolo de tecido / pé (tecidos, movimento, pares) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "蛋",
+        "pinyin": "dàn",
+        "meaning": "ovo"
+      },
+      {
+        "hanzi": "疏",
+        "pinyin": "shū",
+        "meaning": "esparso / distante"
+      },
+      {
+        "hanzi": "疑",
+        "pinyin": "yí",
+        "meaning": "duvidar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-104",
+    "number": 104,
+    "strokes": 5,
+    "radical": "疒",
+    "pinyin": "nè",
+    "namePt": "Doença",
+    "significado": "Enfermidades, sintomas, cura, cansaço",
+    "evolucao": "Pessoa deitada em uma cama apoiada lateralmente com suor ou febre.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (enfermidades, sintomas, cura, cansaço), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "病",
+        "pinyin": "bìng",
+        "meaning": "doença"
+      },
+      {
+        "hanzi": "痛",
+        "pinyin": "tòng",
+        "meaning": "dor"
+      },
+      {
+        "hanzi": "瘦",
+        "pinyin": "shòu",
+        "meaning": "magro"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-105",
+    "number": 105,
+    "strokes": 5,
+    "radical": "癶",
+    "pinyin": "bō",
+    "namePt": "Passos divergentes",
+    "significado": "Subir, partir, abrir caminho",
+    "evolucao": "Dois pés virados para fora iniciando uma subida ou partida.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a passos divergentes (subir, partir, abrir caminho), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "发",
+        "pinyin": "fā",
+        "meaning": "enviar / desenvolver"
+      },
+      {
+        "hanzi": "登",
+        "pinyin": "dēng",
+        "meaning": "subir / registrar"
+      },
+      {
+        "hanzi": "癸",
+        "pinyin": "guǐ",
+        "meaning": "décimo tronco celeste"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-106",
+    "number": 106,
+    "strokes": 5,
+    "radical": "白",
+    "pinyin": "bái",
+    "namePt": "Branco",
+    "significado": "Cor branca, pureza, clareza, luz",
+    "evolucao": "Raio do sol nascente ou grão de arroz descascado bem alvo.",
+    "deducao": "Traz a noção abstrata de cor branca, pureza, clareza, luz, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "百",
+        "pinyin": "bǎi",
+        "meaning": "cem"
+      },
+      {
+        "hanzi": "的",
+        "pinyin": "de",
+        "meaning": "partícula possessiva"
+      },
+      {
+        "hanzi": "皇",
+        "pinyin": "huáng",
+        "meaning": "imperador"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-107",
+    "number": 107,
+    "strokes": 5,
+    "radical": "皮",
+    "pinyin": "pí",
+    "namePt": "Pele / Casca",
+    "significado": "Pele, couro, superfície externa, casca",
+    "evolucao": "Mão retirando a pele de um animal com um instrumento.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de pele / casca (pele, couro, superfície externa, casca) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "波",
+        "pinyin": "bō",
+        "meaning": "onda"
+      },
+      {
+        "hanzi": "破",
+        "pinyin": "pò",
+        "meaning": "quebrar"
+      },
+      {
+        "hanzi": "被",
+        "pinyin": "bèi",
+        "meaning": "cobertor / voz passiva"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-108",
+    "number": 108,
+    "strokes": 5,
+    "radical": "皿",
+    "pinyin": "mǐn",
+    "namePt": "Vasilha / Prato",
+    "significado": "Tigelas, pratos, recipientes de mesa",
+    "evolucao": "Recipiente fundo sobre um pequeno pedestal visto de perfil.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a vasilha / prato (tigelas, pratos, recipientes de mesa) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "盘",
+        "pinyin": "pán",
+        "meaning": "prato / bandeja"
+      },
+      {
+        "hanzi": "盒",
+        "pinyin": "hé",
+        "meaning": "caixa"
+      },
+      {
+        "hanzi": "益",
+        "pinyin": "yì",
+        "meaning": "benefício"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-109",
+    "number": 109,
+    "strokes": 5,
+    "radical": "目",
+    "pinyin": "mù",
+    "namePt": "Olho",
+    "significado": "Visão, olhar, atenção, sono",
+    "evolucao": "Olho humano originalmente horizontal que girou 90 graus para a vertical.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (visão, olhar, atenção, sono), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "看",
+        "pinyin": "kàn",
+        "meaning": "olhar / ver"
+      },
+      {
+        "hanzi": "睡",
+        "pinyin": "shuì",
+        "meaning": "dormir"
+      },
+      {
+        "hanzi": "眼",
+        "pinyin": "yǎn",
+        "meaning": "olho"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-110",
+    "number": 110,
+    "strokes": 5,
+    "radical": "矛",
+    "pinyin": "máo",
+    "namePt": "Lança",
+    "significado": "Lanças, conflito, flexibilidade",
+    "evolucao": "Desenho de uma lança pontiaguda com gancho lateral.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a lança (lanças, conflito, flexibilidade) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "柔",
+        "pinyin": "róu",
+        "meaning": "suave / macio"
+      },
+      {
+        "hanzi": "务",
+        "pinyin": "wù",
+        "meaning": "tarefa / serviço"
+      },
+      {
+        "hanzi": "雾",
+        "pinyin": "wù",
+        "meaning": "neblina"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-111",
+    "number": 111,
+    "strokes": 5,
+    "radical": "矢",
+    "pinyin": "shǐ",
+    "namePt": "Flecha",
+    "significado": "Flechas, direção reta, conhecimento",
+    "evolucao": "Flecha completa com ponta triangular, haste e penas na base.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a flecha (flechas, direção reta, conhecimento) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "知",
+        "pinyin": "zhī",
+        "meaning": "saber"
+      },
+      {
+        "hanzi": "短",
+        "pinyin": "duǎn",
+        "meaning": "curto"
+      },
+      {
+        "hanzi": "矮",
+        "pinyin": "ǎi",
+        "meaning": "baixo (estatura)"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-112",
+    "number": 112,
+    "strokes": 5,
+    "radical": "石",
+    "pinyin": "shí",
+    "namePt": "Pedra / Rocha",
+    "significado": "Pedras, minerais, dureza, moinho",
+    "evolucao": "Bloco de rocha (口) caído ao pé de um penhasco (厂).",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de pedra / rocha (pedras, minerais, dureza, moinho) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "破",
+        "pinyin": "pò",
+        "meaning": "quebrado"
+      },
+      {
+        "hanzi": "碗",
+        "pinyin": "wǎn",
+        "meaning": "tigela"
+      },
+      {
+        "hanzi": "硬",
+        "pinyin": "yìng",
+        "meaning": "duro"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-113",
+    "number": 113,
+    "strokes": 5,
+    "radical": "示",
+    "variant": "礻",
+    "pinyin": "shì",
+    "namePt": "Altar / Espírito",
+    "significado": "Rituais, sorte, bênçãos, espiritualidade",
+    "evolucao": "Mesa de oferendas cerimonial; na esquerda simplifica-se para 礻.",
+    "deducao": "Traz a noção abstrata de rituais, sorte, bênçãos, espiritualidade, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "祝",
+        "pinyin": "zhù",
+        "meaning": "desejar / celebrar"
+      },
+      {
+        "hanzi": "神",
+        "pinyin": "shén",
+        "meaning": "deus / espírito"
+      },
+      {
+        "hanzi": "礼",
+        "pinyin": "lǐ",
+        "meaning": "presente / cortesia"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-114",
+    "number": 114,
+    "strokes": 5,
+    "radical": "禸",
+    "pinyin": "róu",
+    "namePt": "Pegada de fera",
+    "significado": "Rastro de animal no chão, força",
+    "evolucao": "Marca de pata de animal selvagem impressa na terra.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de pegada de fera (rastro de animal no chão, força) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "离",
+        "pinyin": "lí",
+        "meaning": "afastar-se"
+      },
+      {
+        "hanzi": "禽",
+        "pinyin": "qín",
+        "meaning": "aves"
+      },
+      {
+        "hanzi": "禹",
+        "pinyin": "yǔ",
+        "meaning": "Yu (imperador lendário)"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-115",
+    "number": 115,
+    "strokes": 5,
+    "radical": "禾",
+    "pinyin": "hé",
+    "namePt": "Cereal / Grão",
+    "significado": "Arroz, trigo, colheita, agricultura",
+    "evolucao": "Planta de cereal com a espiga pesada curvada no topo.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de cereal / grão (arroz, trigo, colheita, agricultura) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "秋",
+        "pinyin": "qiū",
+        "meaning": "outono"
+      },
+      {
+        "hanzi": "种",
+        "pinyin": "zhǒng",
+        "meaning": "tipo / plantar"
+      },
+      {
+        "hanzi": "和",
+        "pinyin": "hé",
+        "meaning": "e / harmonia"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-116",
+    "number": 116,
+    "strokes": 5,
+    "radical": "穴",
+    "pinyin": "xué",
+    "namePt": "Caverna / Buraco",
+    "significado": "Cavernas, janelas, vazio, profundidade",
+    "evolucao": "Telhado de terra (宀) sobre uma abertura dividida (八) formando uma gruta.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de caverna / buraco (cavernas, janelas, vazio, profundidade) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "空",
+        "pinyin": "kōng",
+        "meaning": "vazio / céu"
+      },
+      {
+        "hanzi": "窗",
+        "pinyin": "chuāng",
+        "meaning": "janela"
+      },
+      {
+        "hanzi": "穿",
+        "pinyin": "chuān",
+        "meaning": "vestir / atravessar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-117",
+    "number": 117,
+    "strokes": 5,
+    "radical": "立",
+    "pinyin": "lì",
+    "namePt": "Ficar de pé",
+    "significado": "Postura ereta, estabelecer, posição",
+    "evolucao": "Pessoa com os braços abertos firmemente plantada sobre o chão.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a ficar de pé (postura ereta, estabelecer, posição), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "站",
+        "pinyin": "zhàn",
+        "meaning": "ficar de pé / estação"
+      },
+      {
+        "hanzi": "音",
+        "pinyin": "yīn",
+        "meaning": "som"
+      },
+      {
+        "hanzi": "童",
+        "pinyin": "tóng",
+        "meaning": "criança"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-118",
+    "number": 118,
+    "strokes": 6,
+    "radical": "竹",
+    "variant": "⺮",
+    "pinyin": "zhú",
+    "namePt": "Bambu",
+    "significado": "Bambu, instrumentos, escrita antiga, cestos",
+    "evolucao": "Dois pares de folhas de bambu pendentes; no topo achata-se em ⺮.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de bambu (bambu, instrumentos, escrita antiga, cestos) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "笑",
+        "pinyin": "xiào",
+        "meaning": "rir"
+      },
+      {
+        "hanzi": "笔",
+        "pinyin": "bǐ",
+        "meaning": "caneta"
+      },
+      {
+        "hanzi": "等",
+        "pinyin": "děng",
+        "meaning": "esperar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-119",
+    "number": 119,
+    "strokes": 6,
+    "radical": "米",
+    "pinyin": "mǐ",
+    "namePt": "Arroz / Grãos",
+    "significado": "Arroz, alimentos, farinha, essência",
+    "evolucao": "Grãos de arroz espalhados ao redor de uma cruz central.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de arroz / grãos (arroz, alimentos, farinha, essência) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "粉",
+        "pinyin": "fěn",
+        "meaning": "pó / macarrão de arroz"
+      },
+      {
+        "hanzi": "糖",
+        "pinyin": "táng",
+        "meaning": "açúcar / doce"
+      },
+      {
+        "hanzi": "精",
+        "pinyin": "jīng",
+        "meaning": "essência / refinado"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-120",
+    "number": 120,
+    "strokes": 6,
+    "radical": "糸",
+    "variant": "纟",
+    "pinyin": "mì",
+    "namePt": "Seda / Fio",
+    "significado": "Fios, tecidos, cores, conexões, laços",
+    "evolucao": "Meada de fios de seda torcidos; na esquerda simplificada torna-se 纟.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a seda / fio (fios, tecidos, cores, conexões, laços) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "红",
+        "pinyin": "hóng",
+        "meaning": "vermelho"
+      },
+      {
+        "hanzi": "给",
+        "pinyin": "gěi",
+        "meaning": "dar"
+      },
+      {
+        "hanzi": "练",
+        "pinyin": "liàn",
+        "meaning": "praticar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-121",
+    "number": 121,
+    "strokes": 6,
+    "radical": "缶",
+    "pinyin": "fǒu",
+    "namePt": "Jarro de barro",
+    "significado": "Vasilhas de argila, falta, música antiga",
+    "evolucao": "Pote de cerâmica com tampa usado para guardar vinho ou tocar ritmo.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a jarro de barro (vasilhas de argila, falta, música antiga) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "缺",
+        "pinyin": "quē",
+        "meaning": "faltar"
+      },
+      {
+        "hanzi": "缸",
+        "pinyin": "gāng",
+        "meaning": "jarra grande"
+      },
+      {
+        "hanzi": "罐",
+        "pinyin": "guàn",
+        "meaning": "lata / pote"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-122",
+    "number": 122,
+    "strokes": 6,
+    "radical": "网",
+    "variant": "罒",
+    "pinyin": "wǎng",
+    "namePt": "Rede",
+    "significado": "Redes, captura, limites, castigo",
+    "evolucao": "Malha trançada de pesca; no topo dos caracteres aparece como 罒.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a rede (redes, captura, limites, castigo) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "罗",
+        "pinyin": "luó",
+        "meaning": "coletar / rede"
+      },
+      {
+        "hanzi": "罪",
+        "pinyin": "zuì",
+        "meaning": "crime / culpa"
+      },
+      {
+        "hanzi": "置",
+        "pinyin": "zhì",
+        "meaning": "colocar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-123",
+    "number": 123,
+    "strokes": 6,
+    "radical": "羊",
+    "variant": "⺶",
+    "pinyin": "yáng",
+    "namePt": "Ovelha / Carneiro",
+    "significado": "Ovelhas, beleza, bondade, abundância",
+    "evolucao": "Cabeça de carneiro vista de frente com chifres simétricos.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de ovelha / carneiro (ovelhas, beleza, bondade, abundância) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "美",
+        "pinyin": "měi",
+        "meaning": "belo"
+      },
+      {
+        "hanzi": "群",
+        "pinyin": "qún",
+        "meaning": "grupo"
+      },
+      {
+        "hanzi": "鲜",
+        "pinyin": "xiān",
+        "meaning": "fresco"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-124",
+    "number": 124,
+    "strokes": 6,
+    "radical": "羽",
+    "pinyin": "yǔ",
+    "namePt": "Pena / Asa",
+    "significado": "Asas, voo, prática repetida, leveza",
+    "evolucao": "Par de asas de pássaro detalhadas lado a lado.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de pena / asa (asas, voo, prática repetida, leveza) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "习",
+        "pinyin": "xí",
+        "meaning": "praticar"
+      },
+      {
+        "hanzi": "翻",
+        "pinyin": "fān",
+        "meaning": "virar / traduzir"
+      },
+      {
+        "hanzi": "翅",
+        "pinyin": "chì",
+        "meaning": "asa"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-125",
+    "number": 125,
+    "strokes": 6,
+    "radical": "老",
+    "variant": "耂",
+    "pinyin": "lǎo",
+    "namePt": "Velho / Ancião",
+    "significado": "Idade avançada, experiência, respeito",
+    "evolucao": "Ancião de cabelos longos apoiado em uma bengala.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (idade avançada, experiência, respeito), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "老",
+        "pinyin": "lǎo",
+        "meaning": "velho / professor"
+      },
+      {
+        "hanzi": "考",
+        "pinyin": "kǎo",
+        "meaning": "exame / testar"
+      },
+      {
+        "hanzi": "者",
+        "pinyin": "zhě",
+        "meaning": "aquele que"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-126",
+    "number": 126,
+    "strokes": 6,
+    "radical": "而",
+    "pinyin": "ér",
+    "namePt": "Barba / E (conjunção)",
+    "significado": "Barba, ligação lógica, transição",
+    "evolucao": "Desenho antigo de pelos de barba crescendo sob o queixo.",
+    "deducao": "Traz a noção abstrata de barba, ligação lógica, transição, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "耐",
+        "pinyin": "nài",
+        "meaning": "suportar / paciência"
+      },
+      {
+        "hanzi": "耍",
+        "pinyin": "shuǎ",
+        "meaning": "brincar"
+      },
+      {
+        "hanzi": "需",
+        "pinyin": "xū",
+        "meaning": "precisar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-127",
+    "number": 127,
+    "strokes": 6,
+    "radical": "耒",
+    "pinyin": "lěi",
+    "namePt": "Arado",
+    "significado": "Lavoura, cultivo, trabalho no campo",
+    "evolucao": "Ferramenta agrícola de madeira com pontas usadas para revolver a terra.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a arado (lavoura, cultivo, trabalho no campo) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "耕",
+        "pinyin": "gēng",
+        "meaning": "arar / cultivar"
+      },
+      {
+        "hanzi": "耗",
+        "pinyin": "hào",
+        "meaning": "consumir"
+      },
+      {
+        "hanzi": "耙",
+        "pinyin": "pá",
+        "meaning": "ancinho"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-128",
+    "number": 128,
+    "strokes": 6,
+    "radical": "耳",
+    "pinyin": "ěr",
+    "namePt": "Orelha",
+    "significado": "Audição, escuta, notícias, inteligência",
+    "evolucao": "Contorno externo de uma orelha humana estilizada.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (audição, escuta, notícias, inteligência), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "听",
+        "pinyin": "tīng",
+        "meaning": "ouvir (forma trad. 聽)"
+      },
+      {
+        "hanzi": "聪",
+        "pinyin": "cōng",
+        "meaning": "inteligente"
+      },
+      {
+        "hanzi": "聊",
+        "pinyin": "liáo",
+        "meaning": "conversar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-129",
+    "number": 129,
+    "strokes": 6,
+    "radical": "聿",
+    "variant": "肀",
+    "pinyin": "yù",
+    "namePt": "Pincel",
+    "significado": "Escrita, leis, livros, registros",
+    "evolucao": "Mão segurando um pincel vertical de caligrafia sobre uma folha.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a pincel (escrita, leis, livros, registros) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "笔",
+        "pinyin": "bǐ",
+        "meaning": "pincel / caneta"
+      },
+      {
+        "hanzi": "建",
+        "pinyin": "jiàn",
+        "meaning": "construir"
+      },
+      {
+        "hanzi": "律",
+        "pinyin": "lǜ",
+        "meaning": "lei / ritmo"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-130",
+    "number": 130,
+    "strokes": 6,
+    "radical": "肉",
+    "variant": "月",
+    "pinyin": "ròu",
+    "namePt": "Carne / Corpo",
+    "significado": "Órgãos, partes do corpo, alimentos",
+    "evolucao": "Corte de carne; em compostos quase sempre aparece igual a 月 na esquerda.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (órgãos, partes do corpo, alimentos), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "肚",
+        "pinyin": "dù",
+        "meaning": "barriga"
+      },
+      {
+        "hanzi": "脸",
+        "pinyin": "liǎn",
+        "meaning": "rosto"
+      },
+      {
+        "hanzi": "脚",
+        "pinyin": "jiǎo",
+        "meaning": "pé"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-131",
+    "number": 131,
+    "strokes": 6,
+    "radical": "臣",
+    "pinyin": "chén",
+    "namePt": "Ministro / Servo",
+    "significado": "Oficiais, olhar atento, serviço público",
+    "evolucao": "Um olho inclinado em reverência representando o ministro diante do rei.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (oficiais, olhar atento, serviço público), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "卧",
+        "pinyin": "wò",
+        "meaning": "deitar"
+      },
+      {
+        "hanzi": "临",
+        "pinyin": "lín",
+        "meaning": "aproximar-se / enfrentar"
+      },
+      {
+        "hanzi": "藏",
+        "pinyin": "cáng",
+        "meaning": "esconder"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-132",
+    "number": 132,
+    "strokes": 6,
+    "radical": "自",
+    "pinyin": "zì",
+    "namePt": "Nariz / Próprio",
+    "significado": "Nariz, eu mesmo, origem, respiração",
+    "evolucao": "Desenho do nariz humano — na China aponta-se para o nariz ao indicar a si mesmo.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (nariz, eu mesmo, origem, respiração), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "自",
+        "pinyin": "zì",
+        "meaning": "próprio"
+      },
+      {
+        "hanzi": "息",
+        "pinyin": "xī",
+        "meaning": "respirar / descansar"
+      },
+      {
+        "hanzi": "臭",
+        "pinyin": "chòu",
+        "meaning": "malcheiroso"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-133",
+    "number": 133,
+    "strokes": 6,
+    "radical": "至",
+    "pinyin": "zhì",
+    "namePt": "Chegar / Extremo",
+    "significado": "Chegada, destino, limite máximo",
+    "evolucao": "Flecha cravada no chão indicando que atingiu seu destino final.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a chegar / extremo (chegada, destino, limite máximo), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "到",
+        "pinyin": "dào",
+        "meaning": "chegar"
+      },
+      {
+        "hanzi": "室",
+        "pinyin": "shì",
+        "meaning": "sala"
+      },
+      {
+        "hanzi": "致",
+        "pinyin": "zhì",
+        "meaning": "causar / enviar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-134",
+    "number": 134,
+    "strokes": 6,
+    "radical": "臼",
+    "pinyin": "jiù",
+    "namePt": "Pilão / Almofariz",
+    "significado": "Moer grãos, cavidade, antigo",
+    "evolucao": "Recipiente escavado de pedra ou madeira usado para socar cereais.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a pilão / almofariz (moer grãos, cavidade, antigo) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "旧",
+        "pinyin": "jiù",
+        "meaning": "antigo / usado"
+      },
+      {
+        "hanzi": "舅",
+        "pinyin": "jiù",
+        "meaning": "tio materno"
+      },
+      {
+        "hanzi": "兴",
+        "pinyin": "xīng",
+        "meaning": "prosperar / animar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-135",
+    "number": 135,
+    "strokes": 6,
+    "radical": "舌",
+    "pinyin": "shé",
+    "namePt": "Língua",
+    "significado": "Paladar, fala, sabor, discurso",
+    "evolucao": "Língua projetando-se para fora de uma boca aberta.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (paladar, fala, sabor, discurso), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "话",
+        "pinyin": "huà",
+        "meaning": "fala / idioma"
+      },
+      {
+        "hanzi": "甜",
+        "pinyin": "tián",
+        "meaning": "doce"
+      },
+      {
+        "hanzi": "乱",
+        "pinyin": "luàn",
+        "meaning": "bagunçado"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-136",
+    "number": 136,
+    "strokes": 6,
+    "radical": "舛",
+    "pinyin": "chuǎn",
+    "namePt": "Oposto / Divergente",
+    "significado": "Direções contrárias, erro, dança",
+    "evolucao": "Dois pés virados para lados opostos simbolizando oposição ou passo de dança.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a oposto / divergente (direções contrárias, erro, dança), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "舞",
+        "pinyin": "wǔ",
+        "meaning": "dançar"
+      },
+      {
+        "hanzi": "瞬",
+        "pinyin": "shùn",
+        "meaning": "instante"
+      },
+      {
+        "hanzi": "桀",
+        "pinyin": "jié",
+        "meaning": "cruel"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-137",
+    "number": 137,
+    "strokes": 6,
+    "radical": "舟",
+    "pinyin": "zhōu",
+    "namePt": "Barco",
+    "significado": "Embarcações, navegação, travessia",
+    "evolucao": "Barco estreito visto de cima com proa, popa e bancos transversais.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a barco (embarcações, navegação, travessia) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "船",
+        "pinyin": "chuán",
+        "meaning": "navio / barco"
+      },
+      {
+        "hanzi": "航",
+        "pinyin": "háng",
+        "meaning": "navegar / aviação"
+      },
+      {
+        "hanzi": "般",
+        "pinyin": "bān",
+        "meaning": "tipo / modo"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-138",
+    "number": 138,
+    "strokes": 6,
+    "radical": "艮",
+    "pinyin": "gèn",
+    "namePt": "Parar / Firme",
+    "significado": "Limite, firmeza, olhar para trás",
+    "evolucao": "Pessoa virando o rosto com o olho fixo enquanto detém o passo.",
+    "deducao": "Traz a noção abstrata de limite, firmeza, olhar para trás, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "很",
+        "pinyin": "hěn",
+        "meaning": "muito"
+      },
+      {
+        "hanzi": "跟",
+        "pinyin": "gēn",
+        "meaning": "seguir / com"
+      },
+      {
+        "hanzi": "根",
+        "pinyin": "gēn",
+        "meaning": "raiz"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-139",
+    "number": 139,
+    "strokes": 6,
+    "radical": "色",
+    "pinyin": "sè",
+    "namePt": "Cor / Expressão",
+    "significado": "Cores, aparência facial, beleza",
+    "evolucao": "Originalmente duas figuras juntas expressando emoção visível no rosto.",
+    "deducao": "Traz a noção abstrata de cores, aparência facial, beleza, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "色",
+        "pinyin": "sè",
+        "meaning": "cor"
+      },
+      {
+        "hanzi": "艳",
+        "pinyin": "yàn",
+        "meaning": "vibrante / belo"
+      },
+      {
+        "hanzi": "绝",
+        "pinyin": "jué",
+        "meaning": "absoluto"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-140",
+    "number": 140,
+    "strokes": 6,
+    "radical": "艸",
+    "variant": "艹",
+    "pinyin": "cǎo",
+    "namePt": "Grama / Planta",
+    "significado": "Plantas, flores, ervas, chás, vegetais",
+    "evolucao": "Dois tufos de capim lado a lado; no topo dos caracteres sempre vira 艹.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de grama / planta (plantas, flores, ervas, chás, vegetais) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "茶",
+        "pinyin": "chá",
+        "meaning": "chá"
+      },
+      {
+        "hanzi": "花",
+        "pinyin": "huā",
+        "meaning": "flor"
+      },
+      {
+        "hanzi": "菜",
+        "pinyin": "cài",
+        "meaning": "legume / prato"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-141",
+    "number": 141,
+    "strokes": 6,
+    "radical": "虍",
+    "pinyin": "hū",
+    "namePt": "Tigre",
+    "significado": "Tigres, ferocidade, coragem, vazio",
+    "evolucao": "Cabeça e listras estilizadas de um tigre feroz.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de tigre (tigres, ferocidade, coragem, vazio) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "虎",
+        "pinyin": "hǔ",
+        "meaning": "tigre"
+      },
+      {
+        "hanzi": "虚",
+        "pinyin": "xū",
+        "meaning": "vazio / modesto"
+      },
+      {
+        "hanzi": "虑",
+        "pinyin": "lǜ",
+        "meaning": "considerar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-142",
+    "number": 142,
+    "strokes": 6,
+    "radical": "虫",
+    "pinyin": "chóng",
+    "namePt": "Inseto / Réptil",
+    "significado": "Insetos, cobras, pequenos animais",
+    "evolucao": "Pictograma de uma cobra com cabeça triangular e corpo enroscado.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de inseto / réptil (insetos, cobras, pequenos animais) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "蛋",
+        "pinyin": "dàn",
+        "meaning": "ovo"
+      },
+      {
+        "hanzi": "蜜",
+        "pinyin": "mì",
+        "meaning": "mel"
+      },
+      {
+        "hanzi": "蝴",
+        "pinyin": "hú",
+        "meaning": "borboleta"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-143",
+    "number": 143,
+    "strokes": 6,
+    "radical": "血",
+    "pinyin": "xuè",
+    "namePt": "Sangue",
+    "significado": "Sangue, vitalidade, parentesco",
+    "evolucao": "Uma gota de sangue (丶) dentro de uma taça cerimonial (皿).",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (sangue, vitalidade, parentesco), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "血",
+        "pinyin": "xuè",
+        "meaning": "sangue"
+      },
+      {
+        "hanzi": "众",
+        "pinyin": "zhòng",
+        "meaning": "multidão"
+      },
+      {
+        "hanzi": "衅",
+        "pinyin": "xìn",
+        "meaning": "disputa"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-144",
+    "number": 144,
+    "strokes": 6,
+    "radical": "行",
+    "pinyin": "xíng",
+    "namePt": "Andar / Rua",
+    "significado": "Caminhos, ruas, ação, profissão",
+    "evolucao": "Encruzilhada de quatro vias vista de cima onde pessoas circulam.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a andar / rua (caminhos, ruas, ação, profissão), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "街",
+        "pinyin": "jiē",
+        "meaning": "rua"
+      },
+      {
+        "hanzi": "卫",
+        "pinyin": "wèi",
+        "meaning": "proteger"
+      },
+      {
+        "hanzi": "衡",
+        "pinyin": "héng",
+        "meaning": "equilíbrio"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-145",
+    "number": 145,
+    "strokes": 6,
+    "radical": "衣",
+    "variant": "衤",
+    "pinyin": "yī",
+    "namePt": "Roupa / Veste",
+    "significado": "Roupas, tecidos, mangas, cobrir",
+    "evolucao": "Gola e mangas abertas de um manto tradicional; na esquerda vira 衤.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a roupa / veste (roupas, tecidos, mangas, cobrir) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "衣",
+        "pinyin": "yī",
+        "meaning": "roupa"
+      },
+      {
+        "hanzi": "裤",
+        "pinyin": "kù",
+        "meaning": "calça"
+      },
+      {
+        "hanzi": "补",
+        "pinyin": "bǔ",
+        "meaning": "remendar / complementar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-146",
+    "number": 146,
+    "strokes": 6,
+    "radical": "襾",
+    "variant": "西",
+    "pinyin": "yà",
+    "namePt": "Cobrir / Oeste",
+    "significado": "Cobertura, oeste, direção do poente",
+    "evolucao": "Pássaro pousando no ninho ao pôr do sol (origem de 西 — oeste).",
+    "deducao": "Traz a noção abstrata de cobertura, oeste, direção do poente, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "西",
+        "pinyin": "xī",
+        "meaning": "oeste"
+      },
+      {
+        "hanzi": "要",
+        "pinyin": "yào",
+        "meaning": "querer / precisar"
+      },
+      {
+        "hanzi": "覆",
+        "pinyin": "fù",
+        "meaning": "cobrir"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-147",
+    "number": 147,
+    "strokes": 7,
+    "radical": "见",
+    "variant": "見",
+    "pinyin": "jiàn",
+    "namePt": "Ver / Enxergar",
+    "significado": "Visão, percepção, encontro, opinião",
+    "evolucao": "Um grande olho (目) sobre pernas humanas (儿) indicando observar ativamente.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a ver / enxergar (visão, percepção, encontro, opinião), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "见",
+        "pinyin": "jiàn",
+        "meaning": "ver / encontrar"
+      },
+      {
+        "hanzi": "觉",
+        "pinyin": "jué",
+        "meaning": "sentir / perceber"
+      },
+      {
+        "hanzi": "观",
+        "pinyin": "guān",
+        "meaning": "observar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-148",
+    "number": 148,
+    "strokes": 7,
+    "radical": "角",
+    "pinyin": "jiǎo",
+    "namePt": "Chifre / Ângulo",
+    "significado": "Chifres, cantos, ângulos, moedas",
+    "evolucao": "Desenho de um chifre animal estriado e pontudo.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de chifre / ângulo (chifres, cantos, ângulos, moedas) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "解",
+        "pinyin": "jiě",
+        "meaning": "resolver / explicar"
+      },
+      {
+        "hanzi": "触",
+        "pinyin": "chù",
+        "meaning": "tocar"
+      },
+      {
+        "hanzi": "角",
+        "pinyin": "jiǎo",
+        "meaning": "canto / ângulo"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-149",
+    "number": 149,
+    "strokes": 7,
+    "radical": "言",
+    "variant": "讠",
+    "pinyin": "yán",
+    "namePt": "Palavra / Fala",
+    "significado": "Linguagem, conversa, leitura, promessa",
+    "evolucao": "Boca com ondas sonoras; na esquerda simplificada aparece sempre como 讠.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a palavra / fala (linguagem, conversa, leitura, promessa), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "说",
+        "pinyin": "shuō",
+        "meaning": "falar"
+      },
+      {
+        "hanzi": "请",
+        "pinyin": "qǐng",
+        "meaning": "por favor"
+      },
+      {
+        "hanzi": "语",
+        "pinyin": "yǔ",
+        "meaning": "idioma"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-150",
+    "number": 150,
+    "strokes": 7,
+    "radical": "谷",
+    "pinyin": "gǔ",
+    "namePt": "Vale",
+    "significado": "Vales entre montanhas, abertura, eco",
+    "evolucao": "Água fluindo por entre encostas até desembocar em um vale aberto.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de vale (vales entre montanhas, abertura, eco) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "谷",
+        "pinyin": "gǔ",
+        "meaning": "vale / cereal"
+      },
+      {
+        "hanzi": "欲",
+        "pinyin": "yù",
+        "meaning": "desejo"
+      },
+      {
+        "hanzi": "容",
+        "pinyin": "róng",
+        "meaning": "conter / aparência"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-151",
+    "number": 151,
+    "strokes": 7,
+    "radical": "豆",
+    "pinyin": "dòu",
+    "namePt": "Feijão / Taça",
+    "significado": "Grãos, leguminosas, recipiente alto",
+    "evolucao": "Originalmente um cálice alto de pedestal usado em banquetes antigos.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de feijão / taça (grãos, leguminosas, recipiente alto) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "豆",
+        "pinyin": "dòu",
+        "meaning": "feijão"
+      },
+      {
+        "hanzi": "短",
+        "pinyin": "duǎn",
+        "meaning": "curto"
+      },
+      {
+        "hanzi": "登",
+        "pinyin": "dēng",
+        "meaning": "subir"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-152",
+    "number": 152,
+    "strokes": 7,
+    "radical": "豕",
+    "pinyin": "shǐ",
+    "namePt": "Porco",
+    "significado": "Porcos, animais domésticos, família",
+    "evolucao": "Porco de perfil com focinho, costas arqueadas, patas e cauda.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de porco (porcos, animais domésticos, família) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "家",
+        "pinyin": "jiā",
+        "meaning": "casa / família"
+      },
+      {
+        "hanzi": "象",
+        "pinyin": "xiàng",
+        "meaning": "elefante / parecer"
+      },
+      {
+        "hanzi": "豪",
+        "pinyin": "háo",
+        "meaning": "grandioso"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-153",
+    "number": 153,
+    "strokes": 7,
+    "radical": "豸",
+    "pinyin": "zhì",
+    "namePt": "Fera felina",
+    "significado": "Mamíferos carnívoros, felinos, astúcia",
+    "evolucao": "Animal predador de dorso longo espreitando sua presa.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de fera felina (mamíferos carnívoros, felinos, astúcia) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "貌",
+        "pinyin": "mào",
+        "meaning": "aparência"
+      },
+      {
+        "hanzi": "豹",
+        "pinyin": "bào",
+        "meaning": "leopardo"
+      },
+      {
+        "hanzi": "貉",
+        "pinyin": "hé",
+        "meaning": "cão-guaxinim"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-154",
+    "number": 154,
+    "strokes": 7,
+    "radical": "贝",
+    "variant": "貝",
+    "pinyin": "bèi",
+    "namePt": "Concha / Dinheiro",
+    "significado": "Riqueza, comércio, preço, valor",
+    "evolucao": "Concha marinha cauri usada como moeda na China antiga.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a concha / dinheiro (riqueza, comércio, preço, valor) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "买",
+        "pinyin": "mǎi",
+        "meaning": "comprar"
+      },
+      {
+        "hanzi": "贵",
+        "pinyin": "guì",
+        "meaning": "caro"
+      },
+      {
+        "hanzi": "财",
+        "pinyin": "cái",
+        "meaning": "riqueza"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-155",
+    "number": 155,
+    "strokes": 7,
+    "radical": "赤",
+    "pinyin": "chì",
+    "namePt": "Vermelho / Nu",
+    "significado": "Vermelho intenso, sinceridade, descoberto",
+    "evolucao": "Grande (大) sobre fogo (火) evocando o brilho rubro das brasas.",
+    "deducao": "Traz a noção abstrata de vermelho intenso, sinceridade, descoberto, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "赤",
+        "pinyin": "chì",
+        "meaning": "vermelho / nu"
+      },
+      {
+        "hanzi": "赫",
+        "pinyin": "hè",
+        "meaning": "brilhante / notável"
+      },
+      {
+        "hanzi": "赦",
+        "pinyin": "shè",
+        "meaning": "perdoar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-156",
+    "number": 156,
+    "strokes": 7,
+    "radical": "走",
+    "pinyin": "zǒu",
+    "namePt": "Andar / Correr",
+    "significado": "Caminhada rápida, movimento, partida",
+    "evolucao": "Pessoa correndo com os braços balançando sobre um pé (止).",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a andar / correr (caminhada rápida, movimento, partida), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "起",
+        "pinyin": "qǐ",
+        "meaning": "levantar"
+      },
+      {
+        "hanzi": "超",
+        "pinyin": "chāo",
+        "meaning": "superar"
+      },
+      {
+        "hanzi": "越",
+        "pinyin": "yuè",
+        "meaning": "ultrapassar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-157",
+    "number": 157,
+    "strokes": 7,
+    "radical": "足",
+    "variant": "⻊",
+    "pinyin": "zú",
+    "namePt": "Pé / Suficiente",
+    "significado": "Pés, saltos, corrida, caminhos, bastar",
+    "evolucao": "Joelho e pé em marcha; na lateral esquerda contrai-se em ⻊.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (pés, saltos, corrida, caminhos, bastar), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "跑",
+        "pinyin": "pǎo",
+        "meaning": "correr"
+      },
+      {
+        "hanzi": "路",
+        "pinyin": "lù",
+        "meaning": "estrada"
+      },
+      {
+        "hanzi": "跳",
+        "pinyin": "tiào",
+        "meaning": "pular"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-158",
+    "number": 158,
+    "strokes": 7,
+    "radical": "身",
+    "pinyin": "shēn",
+    "namePt": "Corpo",
+    "significado": "Corpo humano, postura, gestação, pessoa",
+    "evolucao": "Silhueta lateral de uma mulher grávida simbolizando o corpo humano.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (corpo humano, postura, gestação, pessoa), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "身",
+        "pinyin": "shēn",
+        "meaning": "corpo"
+      },
+      {
+        "hanzi": "躺",
+        "pinyin": "tǎng",
+        "meaning": "deitar-se"
+      },
+      {
+        "hanzi": "躲",
+        "pinyin": "duǒ",
+        "meaning": "esconder-se"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-159",
+    "number": 159,
+    "strokes": 7,
+    "radical": "车",
+    "variant": "車",
+    "pinyin": "chē",
+    "namePt": "Veículo / Carro",
+    "significado": "Carros, rodas, transporte, rotação",
+    "evolucao": "Vista superior de uma carruagem antiga com eixo e duas rodas.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a veículo / carro (carros, rodas, transporte, rotação) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "车",
+        "pinyin": "chē",
+        "meaning": "carro"
+      },
+      {
+        "hanzi": "轻",
+        "pinyin": "qīng",
+        "meaning": "leve"
+      },
+      {
+        "hanzi": "转",
+        "pinyin": "zhuǎn",
+        "meaning": "virar / girar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-160",
+    "number": 160,
+    "strokes": 7,
+    "radical": "辛",
+    "pinyin": "xīn",
+    "namePt": "Picante / Árduo",
+    "significado": "Esforço duro, sabor picante, trabalho",
+    "evolucao": "Instrumento pontiagudo antigo associado a dor, rigor e esforço.",
+    "deducao": "Traz a noção abstrata de esforço duro, sabor picante, trabalho, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "辣",
+        "pinyin": "là",
+        "meaning": "apimentado"
+      },
+      {
+        "hanzi": "辞",
+        "pinyin": "cí",
+        "meaning": "despedir-se / palavra"
+      },
+      {
+        "hanzi": "办",
+        "pinyin": "bàn",
+        "meaning": "lidar / resolver"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-161",
+    "number": 161,
+    "strokes": 7,
+    "radical": "辰",
+    "pinyin": "chén",
+    "namePt": "Manhã / Estrela",
+    "significado": "Tempo, agricultura, quinto ramo terrestre",
+    "evolucao": "Concha usada como foice agrícola antiga sob o céu matinal.",
+    "deducao": "Traz a noção abstrata de tempo, agricultura, quinto ramo terrestre, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "农",
+        "pinyin": "nóng",
+        "meaning": "agricultura"
+      },
+      {
+        "hanzi": "晨",
+        "pinyin": "chén",
+        "meaning": "manhã"
+      },
+      {
+        "hanzi": "震",
+        "pinyin": "zhèn",
+        "meaning": "tremer / terremoto"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-162",
+    "number": 162,
+    "strokes": 7,
+    "radical": "辵",
+    "variant": "辶",
+    "pinyin": "chuò",
+    "namePt": "Caminhar / Movimento",
+    "significado": "Estradas, distância, envio, velocidade",
+    "evolucao": "Combinação de passo (彳) e pé (止); sempre envolve o caractere como 辶.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a caminhar / movimento (estradas, distância, envio, velocidade), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "远",
+        "pinyin": "yuǎn",
+        "meaning": "longe"
+      },
+      {
+        "hanzi": "近",
+        "pinyin": "jìn",
+        "meaning": "perto"
+      },
+      {
+        "hanzi": "送",
+        "pinyin": "sòng",
+        "meaning": "enviar / presentear"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-163",
+    "number": 163,
+    "strokes": 7,
+    "radical": "邑",
+    "variant": "阝",
+    "pinyin": "yì",
+    "namePt": "Cidade (à direita)",
+    "significado": "Cidades, regiões, sobrenomes geográficos",
+    "evolucao": "Recinto cercado com pessoa ajoelhada; na direita simplifica-se para 阝.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a cidade (à direita) (cidades, regiões, sobrenomes geográficos) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "都",
+        "pinyin": "dōu",
+        "meaning": "todos / capital"
+      },
+      {
+        "hanzi": "那",
+        "pinyin": "nà",
+        "meaning": "aquele"
+      },
+      {
+        "hanzi": "部",
+        "pinyin": "bù",
+        "meaning": "parte / departamento"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-164",
+    "number": 164,
+    "strokes": 7,
+    "radical": "酉",
+    "pinyin": "yǒu",
+    "namePt": "Vinho / Jarra",
+    "significado": "Bebidas fermentadas, vinho, maturação",
+    "evolucao": "Ânfora de boca estreita usada para fermentar e armazenar vinho.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a vinho / jarra (bebidas fermentadas, vinho, maturação) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "酒",
+        "pinyin": "jiǔ",
+        "meaning": "vinho / álcool"
+      },
+      {
+        "hanzi": "酸",
+        "pinyin": "suān",
+        "meaning": "azedo / ácido"
+      },
+      {
+        "hanzi": "醒",
+        "pinyin": "xǐng",
+        "meaning": "acordar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-165",
+    "number": 165,
+    "strokes": 7,
+    "radical": "釆",
+    "pinyin": "biàn",
+    "namePt": "Distinguir",
+    "significado": "Separar, diferenciar, rastros claros",
+    "evolucao": "Pegadas nítidas de um animal permitindo identificar e distinguir espécies.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a distinguir (separar, diferenciar, rastros claros), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "采",
+        "pinyin": "cǎi",
+        "meaning": "colher"
+      },
+      {
+        "hanzi": "释",
+        "pinyin": "shì",
+        "meaning": "explicar / liberar"
+      },
+      {
+        "hanzi": "番",
+        "pinyin": "fān",
+        "meaning": "vez / turno"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-166",
+    "number": 166,
+    "strokes": 7,
+    "radical": "里",
+    "pinyin": "lǐ",
+    "namePt": "Aldeia / Dentro",
+    "significado": "Bairro, interior, medida de distância",
+    "evolucao": "Campo agrícola (田) sobre terra habitada (土) formando um vilarejo.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a aldeia / dentro (bairro, interior, medida de distância) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "里",
+        "pinyin": "lǐ",
+        "meaning": "dentro"
+      },
+      {
+        "hanzi": "重",
+        "pinyin": "zhòng",
+        "meaning": "pesado"
+      },
+      {
+        "hanzi": "野",
+        "pinyin": "yě",
+        "meaning": "selvagem"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-167",
+    "number": 167,
+    "strokes": 8,
+    "radical": "金",
+    "variant": "钅",
+    "pinyin": "jīn",
+    "namePt": "Metal / Ouro",
+    "significado": "Metais, moedas, ferramentas, brilho",
+    "evolucao": "Pepitas de ouro sob a terra e cobertura; na esquerda simplificada vira 钅.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a metal / ouro (metais, moedas, ferramentas, brilho) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "钱",
+        "pinyin": "qián",
+        "meaning": "dinheiro"
+      },
+      {
+        "hanzi": "错",
+        "pinyin": "cuò",
+        "meaning": "errado"
+      },
+      {
+        "hanzi": "铁",
+        "pinyin": "tiě",
+        "meaning": "ferro"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-168",
+    "number": 168,
+    "strokes": 8,
+    "radical": "长",
+    "variant": "長",
+    "pinyin": "cháng",
+    "namePt": "Longo / Crescer",
+    "significado": "Comprimento, crescimento, liderança",
+    "evolucao": "Ancião de longos cabelos esvoaçantes apoiado em cajado.",
+    "deducao": "Traz a noção abstrata de comprimento, crescimento, liderança, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "长",
+        "pinyin": "cháng",
+        "meaning": "longo / crescer"
+      },
+      {
+        "hanzi": "张",
+        "pinyin": "zhāng",
+        "meaning": "abrir / esticar"
+      },
+      {
+        "hanzi": "账",
+        "pinyin": "zhàng",
+        "meaning": "conta"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-169",
+    "number": 169,
+    "strokes": 8,
+    "radical": "门",
+    "variant": "門",
+    "pinyin": "mén",
+    "namePt": "Portão / Porta",
+    "significado": "Portas duplas, entrada, espaços, perguntas",
+    "evolucao": "Duas folhas simétricas de um portão tradicional chinês.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a portão / porta (portas duplas, entrada, espaços, perguntas) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "问",
+        "pinyin": "wèn",
+        "meaning": "perguntar"
+      },
+      {
+        "hanzi": "间",
+        "pinyin": "jiān",
+        "meaning": "entre / cômodo"
+      },
+      {
+        "hanzi": "闭",
+        "pinyin": "bì",
+        "meaning": "fechar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-170",
+    "number": 170,
+    "strokes": 8,
+    "radical": "阜",
+    "variant": "阝",
+    "pinyin": "fù",
+    "namePt": "Colina (à esquerda)",
+    "significado": "Montes, degraus, barreiras, terreno",
+    "evolucao": "Escadaria natural em uma encosta; na esquerda simplifica-se para 阝.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de colina (à esquerda) (montes, degraus, barreiras, terreno) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "院",
+        "pinyin": "yuàn",
+        "meaning": "pátio / hospital"
+      },
+      {
+        "hanzi": "阳",
+        "pinyin": "yáng",
+        "meaning": "sol / yang"
+      },
+      {
+        "hanzi": "队",
+        "pinyin": "duì",
+        "meaning": "equipe / fila"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-171",
+    "number": 171,
+    "strokes": 8,
+    "radical": "隶",
+    "pinyin": "lì",
+    "namePt": "Alcançar / Subordinado",
+    "significado": "Seguir de perto, subordinar, escrita clerical",
+    "evolucao": "Mão segurando a cauda de um animal simbolizando alcançar ou capturar.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a alcançar / subordinado (seguir de perto, subordinar, escrita clerical), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "隶",
+        "pinyin": "lì",
+        "meaning": "subordinar"
+      },
+      {
+        "hanzi": "康",
+        "pinyin": "kāng",
+        "meaning": "saúde"
+      },
+      {
+        "hanzi": "逮",
+        "pinyin": "dài",
+        "meaning": "capturar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-172",
+    "number": 172,
+    "strokes": 8,
+    "radical": "隹",
+    "pinyin": "zhuī",
+    "namePt": "Pássaro de cauda curta",
+    "significado": "Aves, reunião, dificuldade, voo",
+    "evolucao": "Perfil estilizado de um pequeno pássaro com bico, asas e patas.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de pássaro de cauda curta (aves, reunião, dificuldade, voo) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "难",
+        "pinyin": "nán",
+        "meaning": "difícil"
+      },
+      {
+        "hanzi": "准",
+        "pinyin": "zhǔn",
+        "meaning": "preciso / permitir"
+      },
+      {
+        "hanzi": "集",
+        "pinyin": "jí",
+        "meaning": "reunir"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-173",
+    "number": 173,
+    "strokes": 8,
+    "radical": "雨",
+    "pinyin": "yǔ",
+    "namePt": "Chuva",
+    "significado": "Chuva, neve, nuvens, fenômenos do céu",
+    "evolucao": "Gotas de água caindo de uma nuvem sob a linha do céu.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de chuva (chuva, neve, nuvens, fenômenos do céu) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "雪",
+        "pinyin": "xuě",
+        "meaning": "neve"
+      },
+      {
+        "hanzi": "云",
+        "pinyin": "yún",
+        "meaning": "nuvem"
+      },
+      {
+        "hanzi": "零",
+        "pinyin": "líng",
+        "meaning": "zero"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-174",
+    "number": 174,
+    "strokes": 8,
+    "radical": "青",
+    "pinyin": "qīng",
+    "namePt": "Azul-esverdeado / Jovem",
+    "significado": "Cor da natureza, juventude, clareza",
+    "evolucao": "Planta nascendo (生) sobre pigmento mineral de mina (丹).",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de azul-esverdeado / jovem (cor da natureza, juventude, clareza) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "清",
+        "pinyin": "qīng",
+        "meaning": "limpo"
+      },
+      {
+        "hanzi": "晴",
+        "pinyin": "qíng",
+        "meaning": "ensolarado"
+      },
+      {
+        "hanzi": "请",
+        "pinyin": "qǐng",
+        "meaning": "convidar / por favor"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-175",
+    "number": 175,
+    "strokes": 8,
+    "radical": "非",
+    "pinyin": "fēi",
+    "namePt": "Não / Errado",
+    "significado": "Negação, oposição, contraste",
+    "evolucao": "Duas asas abertas em direções opostas simbolizando divergência.",
+    "deducao": "Traz a noção abstrata de negação, oposição, contraste, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "非",
+        "pinyin": "fēi",
+        "meaning": "não / extraordinário"
+      },
+      {
+        "hanzi": "靠",
+        "pinyin": "kào",
+        "meaning": "apoiar-se / depender"
+      },
+      {
+        "hanzi": "悲",
+        "pinyin": "bēi",
+        "meaning": "triste"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-176",
+    "number": 176,
+    "strokes": 9,
+    "radical": "面",
+    "pinyin": "miàn",
+    "namePt": "Rosto / Superfície",
+    "significado": "Face, lado, superfície, macarrão",
+    "evolucao": "Contorno de um rosto humano com o olho no centro.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (face, lado, superfície, macarrão), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "面",
+        "pinyin": "miàn",
+        "meaning": "rosto / macarrão"
+      },
+      {
+        "hanzi": "腼",
+        "pinyin": "miǎn",
+        "meaning": "tímido"
+      },
+      {
+        "hanzi": "面条",
+        "pinyin": "miàntiáo",
+        "meaning": "macarrão"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-177",
+    "number": 177,
+    "strokes": 9,
+    "radical": "革",
+    "pinyin": "gé",
+    "namePt": "Couro / Reforma",
+    "significado": "Couro curtido, calçados, mudança radical",
+    "evolucao": "Pele de animal esticada para curtimento — mudar a pele significa reformar.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a couro / reforma (couro curtido, calçados, mudança radical) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "鞋",
+        "pinyin": "xié",
+        "meaning": "sapato"
+      },
+      {
+        "hanzi": "革",
+        "pinyin": "gé",
+        "meaning": "couro / reforma"
+      },
+      {
+        "hanzi": "鞠",
+        "pinyin": "jū",
+        "meaning": "curvar-se"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-178",
+    "number": 178,
+    "strokes": 9,
+    "radical": "韦",
+    "variant": "韋",
+    "pinyin": "wéi",
+    "namePt": "Couro macio / Cercar",
+    "significado": "Couro curtido, contorno, defesa",
+    "evolucao": "Dois pés girando em volta de uma cidade fortificada.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a couro macio / cercar (couro curtido, contorno, defesa) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "伟",
+        "pinyin": "wěi",
+        "meaning": "grandioso"
+      },
+      {
+        "hanzi": "围",
+        "pinyin": "wéi",
+        "meaning": "cercar"
+      },
+      {
+        "hanzi": "韩",
+        "pinyin": "hán",
+        "meaning": "Coreia / sobrenome"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-179",
+    "number": 179,
+    "strokes": 9,
+    "radical": "韭",
+    "pinyin": "jiǔ",
+    "namePt": "Cebolinha / Alho-poró",
+    "significado": "Ervas aromáticas, hortaliças",
+    "evolucao": "Folhas finas de cebolinha crescendo retas sobre a linha do solo.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de cebolinha / alho-poró (ervas aromáticas, hortaliças) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "韭",
+        "pinyin": "jiǔ",
+        "meaning": "cebolinha chinesa"
+      },
+      {
+        "hanzi": "韯",
+        "pinyin": "xiān",
+        "meaning": "alho selvagem"
+      },
+      {
+        "hanzi": "韭菜",
+        "pinyin": "jiǔcài",
+        "meaning": "alho-poró chinês"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-180",
+    "number": 180,
+    "strokes": 9,
+    "radical": "音",
+    "pinyin": "yīn",
+    "namePt": "Som / Música",
+    "significado": "Sons, notas musicais, notícias, significado",
+    "evolucao": "Palavra (言) com um traço extra dentro da boca enfatizando a vibração sonora.",
+    "deducao": "Traz a noção abstrata de sons, notas musicais, notícias, significado, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "音",
+        "pinyin": "yīn",
+        "meaning": "som"
+      },
+      {
+        "hanzi": "意",
+        "pinyin": "yì",
+        "meaning": "significado / ideia"
+      },
+      {
+        "hanzi": "响",
+        "pinyin": "xiǎng",
+        "meaning": "soar / alto"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-181",
+    "number": 181,
+    "strokes": 9,
+    "radical": "页",
+    "variant": "頁",
+    "pinyin": "yè",
+    "namePt": "Cabeça / Página",
+    "significado": "Cabeça, rosto, ordem, folhas de livro",
+    "evolucao": "Figura humana destacando uma cabeça grande — usado hoje também para página.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (cabeça, rosto, ordem, folhas de livro), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "题",
+        "pinyin": "tí",
+        "meaning": "questão / tema"
+      },
+      {
+        "hanzi": "顺",
+        "pinyin": "shùn",
+        "meaning": "suave / favorável"
+      },
+      {
+        "hanzi": "颜",
+        "pinyin": "yán",
+        "meaning": "cor / rosto"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-182",
+    "number": 182,
+    "strokes": 9,
+    "radical": "风",
+    "variant": "風",
+    "pinyin": "fēng",
+    "namePt": "Vento",
+    "significado": "Vento, brisa, costumes, estilo",
+    "evolucao": "Originalmente o pássaro mitológico fênix cujas asas geravam os ventos.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de vento (vento, brisa, costumes, estilo) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "风",
+        "pinyin": "fēng",
+        "meaning": "vento"
+      },
+      {
+        "hanzi": "飘",
+        "pinyin": "piāo",
+        "meaning": "flutuar"
+      },
+      {
+        "hanzi": "刮",
+        "pinyin": "guā",
+        "meaning": "soprar / raspar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-183",
+    "number": 183,
+    "strokes": 9,
+    "radical": "飞",
+    "variant": "飛",
+    "pinyin": "fēi",
+    "namePt": "Voar",
+    "significado": "Voo, rapidez, elevação",
+    "evolucao": "Pássaro de asas bem abertas planando no céu.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a voar (voo, rapidez, elevação), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "飞",
+        "pinyin": "fēi",
+        "meaning": "voar"
+      },
+      {
+        "hanzi": "飞机",
+        "pinyin": "fēijī",
+        "meaning": "avião"
+      },
+      {
+        "hanzi": "飞快",
+        "pinyin": "fēikuài",
+        "meaning": "veloz"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-184",
+    "number": 184,
+    "strokes": 9,
+    "radical": "食",
+    "variant": "饣",
+    "pinyin": "shí",
+    "namePt": "Comida / Comer",
+    "significado": "Alimentos, refeições, fome, saciedade",
+    "evolucao": "Vasilha tampada cheia de arroz cozido; na esquerda simplificada vira 饣.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a comida / comer (alimentos, refeições, fome, saciedade) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "饭",
+        "pinyin": "fàn",
+        "meaning": "refeição / arroz"
+      },
+      {
+        "hanzi": "饿",
+        "pinyin": "è",
+        "meaning": "com fome"
+      },
+      {
+        "hanzi": "馆",
+        "pinyin": "guǎn",
+        "meaning": "restaurante / pavilhão"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-185",
+    "number": 185,
+    "strokes": 9,
+    "radical": "首",
+    "pinyin": "shǒu",
+    "namePt": "Cabeça / Primeiro",
+    "significado": "Cabeça, liderança, início, poema",
+    "evolucao": "Rosto com olhos e fios de cabelo no topo indicando o que vem primeiro.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (cabeça, liderança, início, poema), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "首",
+        "pinyin": "shǒu",
+        "meaning": "primeiro / capital"
+      },
+      {
+        "hanzi": "道",
+        "pinyin": "dào",
+        "meaning": "caminho / saber"
+      },
+      {
+        "hanzi": "导",
+        "pinyin": "dǎo",
+        "meaning": "conduzir"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-186",
+    "number": 186,
+    "strokes": 9,
+    "radical": "香",
+    "pinyin": "xiāng",
+    "namePt": "Fragrância / Aroma",
+    "significado": "Cheiro agradável, incenso, sabor",
+    "evolucao": "Cereal maduro (禾) sobre o doce do sol/mel (日) exalando aroma agradável.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de fragrância / aroma (cheiro agradável, incenso, sabor) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "香",
+        "pinyin": "xiāng",
+        "meaning": "perfumado"
+      },
+      {
+        "hanzi": "馨",
+        "pinyin": "xīn",
+        "meaning": "fragrância duradoura"
+      },
+      {
+        "hanzi": "馥",
+        "pinyin": "fù",
+        "meaning": "aroma intenso"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-187",
+    "number": 187,
+    "strokes": 10,
+    "radical": "马",
+    "variant": "馬",
+    "pinyin": "mǎ",
+    "namePt": "Cavalo",
+    "significado": "Cavalos, montaria, velocidade, transporte",
+    "evolucao": "Perfil de um cavalo com crina, dorso e quatro patas reduzidas a uma linha.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de cavalo (cavalos, montaria, velocidade, transporte) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "马",
+        "pinyin": "mǎ",
+        "meaning": "cavalo"
+      },
+      {
+        "hanzi": "骑",
+        "pinyin": "qí",
+        "meaning": "andar a cavalo/bike"
+      },
+      {
+        "hanzi": "验",
+        "pinyin": "yàn",
+        "meaning": "testar / verificar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-188",
+    "number": 188,
+    "strokes": 10,
+    "radical": "骨",
+    "pinyin": "gǔ",
+    "namePt": "Osso",
+    "significado": "Ossos, estrutura, esqueleto, firmeza",
+    "evolucao": "Articulações ósseas encaixadas acima da parte de carne (月).",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (ossos, estrutura, esqueleto, firmeza), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "骨",
+        "pinyin": "gǔ",
+        "meaning": "osso"
+      },
+      {
+        "hanzi": "滑",
+        "pinyin": "huá",
+        "meaning": "escorregadio"
+      },
+      {
+        "hanzi": "体",
+        "pinyin": "tǐ",
+        "meaning": "corpo"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-189",
+    "number": 189,
+    "strokes": 10,
+    "radical": "高",
+    "pinyin": "gāo",
+    "namePt": "Alto / Elevado",
+    "significado": "Altura, excelência, edifícios altos",
+    "evolucao": "Torre de dois andares com telhado pontudo vista de frente.",
+    "deducao": "Traz a noção abstrata de altura, excelência, edifícios altos, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "高",
+        "pinyin": "gāo",
+        "meaning": "alto"
+      },
+      {
+        "hanzi": "搞",
+        "pinyin": "gǎo",
+        "meaning": "fazer / lidar"
+      },
+      {
+        "hanzi": "稿",
+        "pinyin": "gǎo",
+        "meaning": "rascunho / manuscrito"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-190",
+    "number": 190,
+    "strokes": 10,
+    "radical": "髟",
+    "pinyin": "biāo",
+    "namePt": "Cabelo longo",
+    "significado": "Cabelos, penteados, barbas, pelos",
+    "evolucao": "Combinação de longo (长) e fios estilizados (彡) formando cabeleira.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (cabelos, penteados, barbas, pelos), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "发",
+        "pinyin": "fà",
+        "meaning": "cabelo (trad. 髮)"
+      },
+      {
+        "hanzi": "松",
+        "pinyin": "sōng",
+        "meaning": "solto / pinheiro"
+      },
+      {
+        "hanzi": "胡",
+        "pinyin": "hú",
+        "meaning": "bigode / barba"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-191",
+    "number": 191,
+    "strokes": 10,
+    "radical": "鬥",
+    "pinyin": "dòu",
+    "namePt": "Luta / Combate",
+    "significado": "Conflito, disputa, competição",
+    "evolucao": "Dois guerreiros frente a frente com os braços erguidos em combate.",
+    "deducao": "Sinaliza ações, movimentos ou processos relacionados a luta / combate (conflito, disputa, competição), facilitando identificar verbos compostos.",
+    "categoria": "acao",
+    "exemplos": [
+      {
+        "hanzi": "闹",
+        "pinyin": "nào",
+        "meaning": "agitado / barulhento"
+      },
+      {
+        "hanzi": "斗",
+        "pinyin": "dòu",
+        "meaning": "lutar"
+      },
+      {
+        "hanzi": "阄",
+        "pinyin": "jiū",
+        "meaning": "sorteio"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-192",
+    "number": 192,
+    "strokes": 10,
+    "radical": "鬯",
+    "pinyin": "chàng",
+    "namePt": "Vinho aromático",
+    "significado": "Oferendas cerimoniais, ervas perfumadas",
+    "evolucao": "Vaso ritual preenchido com grãos aromáticos misturados a vinho.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a vinho aromático (oferendas cerimoniais, ervas perfumadas) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "郁",
+        "pinyin": "yù",
+        "meaning": "denso / melancólico"
+      },
+      {
+        "hanzi": "鬯",
+        "pinyin": "chàng",
+        "meaning": "vinho ritual"
+      },
+      {
+        "hanzi": "鬱",
+        "pinyin": "yù",
+        "meaning": "exuberante / deprimido"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-193",
+    "number": 193,
+    "strokes": 10,
+    "radical": "鬲",
+    "pinyin": "lì",
+    "namePt": "Caldeirão tripé",
+    "significado": "Vaso de cozimento de três pernas ocas",
+    "evolucao": "Caldeirão de bronze antigo com três pernas ocas para aquecer rápido.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a caldeirão tripé (vaso de cozimento de três pernas ocas) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "隔",
+        "pinyin": "gé",
+        "meaning": "separar"
+      },
+      {
+        "hanzi": "融",
+        "pinyin": "róng",
+        "meaning": "derreter / fundir"
+      },
+      {
+        "hanzi": "鬲",
+        "pinyin": "lì",
+        "meaning": "caldeirão tripé"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-194",
+    "number": 194,
+    "strokes": 10,
+    "radical": "鬼",
+    "pinyin": "guǐ",
+    "namePt": "Fantasma / Espírito",
+    "significado": "Espíritos, mistério, astúcia, alma",
+    "evolucao": "Figura humana usando uma grande máscara ritual em cerimônia antiga.",
+    "deducao": "Traz a noção abstrata de espíritos, mistério, astúcia, alma, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "鬼",
+        "pinyin": "guǐ",
+        "meaning": "fantasma"
+      },
+      {
+        "hanzi": "魔",
+        "pinyin": "mó",
+        "meaning": "magia / demônio"
+      },
+      {
+        "hanzi": "魂",
+        "pinyin": "hún",
+        "meaning": "alma"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-195",
+    "number": 195,
+    "strokes": 11,
+    "radical": "鱼",
+    "variant": "魚",
+    "pinyin": "yú",
+    "namePt": "Peixe",
+    "significado": "Peixes, vida aquática, frescor",
+    "evolucao": "Peixe completo com cabeça, escamas e nadadeira caudal.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de peixe (peixes, vida aquática, frescor) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "鱼",
+        "pinyin": "yú",
+        "meaning": "peixe"
+      },
+      {
+        "hanzi": "鲜",
+        "pinyin": "xiān",
+        "meaning": "fresco"
+      },
+      {
+        "hanzi": "鲁",
+        "pinyin": "lǔ",
+        "meaning": "Shandong / franco"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-196",
+    "number": 196,
+    "strokes": 11,
+    "radical": "鸟",
+    "variant": "鳥",
+    "pinyin": "niǎo",
+    "namePt": "Pássaro",
+    "significado": "Aves de cauda longa, voo, liberdade",
+    "evolucao": "Pássaro de perfil com crista, olho, bico e cauda longa.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de pássaro (aves de cauda longa, voo, liberdade) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "鸟",
+        "pinyin": "niǎo",
+        "meaning": "pássaro"
+      },
+      {
+        "hanzi": "鸡",
+        "pinyin": "jī",
+        "meaning": "galinha / frango"
+      },
+      {
+        "hanzi": "鸭",
+        "pinyin": "yā",
+        "meaning": "pato"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-197",
+    "number": 197,
+    "strokes": 11,
+    "radical": "卤",
+    "variant": "鹵",
+    "pinyin": "lǔ",
+    "namePt": "Sal / Salmoura",
+    "significado": "Sal mineral, sabor salgado, conservas",
+    "evolucao": "Recipiente contendo cristais de sal natural coletados do solo.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de sal / salmoura (sal mineral, sabor salgado, conservas) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "盐",
+        "pinyin": "yán",
+        "meaning": "sal"
+      },
+      {
+        "hanzi": "咸",
+        "pinyin": "xián",
+        "meaning": "salgado"
+      },
+      {
+        "hanzi": "碱",
+        "pinyin": "jiǎn",
+        "meaning": "alcalino"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-198",
+    "number": 198,
+    "strokes": 11,
+    "radical": "鹿",
+    "pinyin": "lù",
+    "namePt": "Cervo / Veado",
+    "significado": "Cervos, graça, rapidez, beleza natural",
+    "evolucao": "Cervo com galhada ramificada, corpo esguio e patas ágeis.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de cervo / veado (cervos, graça, rapidez, beleza natural) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "鹿",
+        "pinyin": "lù",
+        "meaning": "cervo"
+      },
+      {
+        "hanzi": "丽",
+        "pinyin": "lì",
+        "meaning": "belo"
+      },
+      {
+        "hanzi": "麟",
+        "pinyin": "lín",
+        "meaning": "unicórnio mítico Qilin"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-199",
+    "number": 199,
+    "strokes": 11,
+    "radical": "麦",
+    "variant": "麥",
+    "pinyin": "mài",
+    "namePt": "Trigo",
+    "significado": "Trigo, farinha, pães, colheita",
+    "evolucao": "Espiga de trigo trazida do céu segundo a tradição agrícola antiga.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de trigo (trigo, farinha, pães, colheita) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "麦",
+        "pinyin": "mài",
+        "meaning": "trigo"
+      },
+      {
+        "hanzi": "面",
+        "pinyin": "miàn",
+        "meaning": "farinha / macarrão"
+      },
+      {
+        "hanzi": "麸",
+        "pinyin": "fū",
+        "meaning": "farelo"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-200",
+    "number": 200,
+    "strokes": 11,
+    "radical": "麻",
+    "pinyin": "má",
+    "namePt": "Cânhamo / Dormência",
+    "significado": "Fibras têxteis, sésamo, formigamento",
+    "evolucao": "Fibras de plantas (林) secando sob o telhado de um galpão (广).",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de cânhamo / dormência (fibras têxteis, sésamo, formigamento) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "麻",
+        "pinyin": "má",
+        "meaning": "cânhamo / dormente"
+      },
+      {
+        "hanzi": "磨",
+        "pinyin": "mó",
+        "meaning": "moer / polir"
+      },
+      {
+        "hanzi": "魔",
+        "pinyin": "mó",
+        "meaning": "mágico"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-201",
+    "number": 201,
+    "strokes": 12,
+    "radical": "黄",
+    "variant": "黃",
+    "pinyin": "huáng",
+    "namePt": "Amarelo",
+    "significado": "Cor amarela, terra fértil, imperador",
+    "evolucao": "Originalmente um ornamento de jade amarelo usado na cintura.",
+    "deducao": "Traz a noção abstrata de cor amarela, terra fértil, imperador, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "黄",
+        "pinyin": "huáng",
+        "meaning": "amarelo"
+      },
+      {
+        "hanzi": "横",
+        "pinyin": "héng",
+        "meaning": "horizontal"
+      },
+      {
+        "hanzi": "黄金",
+        "pinyin": "huángjīn",
+        "meaning": "ouro"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-202",
+    "number": 202,
+    "strokes": 12,
+    "radical": "黍",
+    "pinyin": "shǔ",
+    "namePt": "Painço / Milheto",
+    "significado": "Grãos dourados, cultivo ancestral",
+    "evolucao": "Planta de cereal (禾) misturada com água (水) usada na culinária antiga.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de painço / milheto (grãos dourados, cultivo ancestral) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "黎",
+        "pinyin": "lí",
+        "meaning": "aurora / povo"
+      },
+      {
+        "hanzi": "黏",
+        "pinyin": "nián",
+        "meaning": "pegajoso"
+      },
+      {
+        "hanzi": "黍",
+        "pinyin": "shǔ",
+        "meaning": "milheto"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-203",
+    "number": 203,
+    "strokes": 12,
+    "radical": "黑",
+    "pinyin": "hēi",
+    "namePt": "Preto / Escuro",
+    "significado": "Cor preta, escuridão, silêncio, tinta",
+    "evolucao": "Chaminé enegrecida pela fumaça sobre as brasas do fogo (灬).",
+    "deducao": "Traz a noção abstrata de cor preta, escuridão, silêncio, tinta, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "黑",
+        "pinyin": "hēi",
+        "meaning": "preto"
+      },
+      {
+        "hanzi": "点",
+        "pinyin": "diǎn",
+        "meaning": "ponto / hora"
+      },
+      {
+        "hanzi": "默",
+        "pinyin": "mò",
+        "meaning": "silencioso"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-204",
+    "number": 204,
+    "strokes": 12,
+    "radical": "黹",
+    "pinyin": "zhǐ",
+    "namePt": "Bordado",
+    "significado": "Costura fina, bordados cerimoniais",
+    "evolucao": "Pontos simétricos de agulha bordados sobre um tecido de seda.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a bordado (costura fina, bordados cerimoniais) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "黹",
+        "pinyin": "zhǐ",
+        "meaning": "bordado"
+      },
+      {
+        "hanzi": "黻",
+        "pinyin": "fú",
+        "meaning": "bordado ritual"
+      },
+      {
+        "hanzi": "黼",
+        "pinyin": "fǔ",
+        "meaning": "ornamento de machado"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-205",
+    "number": 205,
+    "strokes": 13,
+    "radical": "黾",
+    "variant": "黽",
+    "pinyin": "mǐn",
+    "namePt": "Sapo / Esforço",
+    "significado": "Anfíbios, tartarugas, diligência",
+    "evolucao": "Pictograma de um sapo ou rã visto de cima com pernas abertas.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de sapo / esforço (anfíbios, tartarugas, diligência) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "蝇",
+        "pinyin": "yíng",
+        "meaning": "mosca"
+      },
+      {
+        "hanzi": "绳",
+        "pinyin": "shéng",
+        "meaning": "corda"
+      },
+      {
+        "hanzi": "龟",
+        "pinyin": "guī",
+        "meaning": "tartaruga"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-206",
+    "number": 206,
+    "strokes": 13,
+    "radical": "鼎",
+    "pinyin": "dǐng",
+    "namePt": "Caldeirão cerimonial",
+    "significado": "Autoridade, estabilidade, prestígio",
+    "evolucao": "Vaso sagrado de bronze com duas alças e pés robustos, símbolo de poder.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a caldeirão cerimonial (autoridade, estabilidade, prestígio) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "鼎",
+        "pinyin": "dǐng",
+        "meaning": "caldeirão / auge"
+      },
+      {
+        "hanzi": "鼐",
+        "pinyin": "nài",
+        "meaning": "grande caldeirão"
+      },
+      {
+        "hanzi": "鼎盛",
+        "pinyin": "dǐngshèng",
+        "meaning": "apogeu"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-207",
+    "number": 207,
+    "strokes": 13,
+    "radical": "鼓",
+    "pinyin": "gǔ",
+    "namePt": "Tambor",
+    "significado": "Tambores, ritmo, incentivo, vibração",
+    "evolucao": "Tambor apoiado em pedestal com uma mão (支) batendo a baqueta.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a tambor (tambores, ritmo, incentivo, vibração) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "鼓",
+        "pinyin": "gǔ",
+        "meaning": "tambor / encorajar"
+      },
+      {
+        "hanzi": "鼓励",
+        "pinyin": "gǔlì",
+        "meaning": "incentivar"
+      },
+      {
+        "hanzi": "鼓掌",
+        "pinyin": "gǔzhǎng",
+        "meaning": "aplaudir"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-208",
+    "number": 208,
+    "strokes": 13,
+    "radical": "鼠",
+    "pinyin": "shǔ",
+    "namePt": "Rato / Roedor",
+    "significado": "Roedores, agilidade, primeiro signo",
+    "evolucao": "Cabeça dentuça, corpo curvado e longa cauda de um rato.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de rato / roedor (roedores, agilidade, primeiro signo) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "鼠",
+        "pinyin": "shǔ",
+        "meaning": "rato"
+      },
+      {
+        "hanzi": "袋鼠",
+        "pinyin": "dàishǔ",
+        "meaning": "canguru"
+      },
+      {
+        "hanzi": "松鼠",
+        "pinyin": "sōngshǔ",
+        "meaning": "esquilo"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-209",
+    "number": 209,
+    "strokes": 14,
+    "radical": "鼻",
+    "pinyin": "bí",
+    "namePt": "Nariz",
+    "significado": "Olfato, respiração, ponto inicial",
+    "evolucao": "Combinação de nariz original (自) com o som fonético 畀.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (olfato, respiração, ponto inicial), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "鼻",
+        "pinyin": "bí",
+        "meaning": "nariz"
+      },
+      {
+        "hanzi": "鼾",
+        "pinyin": "hān",
+        "meaning": "ronco"
+      },
+      {
+        "hanzi": "嗅",
+        "pinyin": "xiù",
+        "meaning": "cheirar"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-210",
+    "number": 210,
+    "strokes": 14,
+    "radical": "齐",
+    "variant": "齊",
+    "pinyin": "qí",
+    "namePt": "Uniforme / Alinhado",
+    "significado": "Nivelado, organizado, completo, junto",
+    "evolucao": "Três espigas de trigo perfeitamente alinhadas na mesma altura.",
+    "deducao": "Traz a noção abstrata de nivelado, organizado, completo, junto, servindo como chave lógica para lembrar tanto o significado quanto a estrutura do caractere.",
+    "categoria": "conceito",
+    "exemplos": [
+      {
+        "hanzi": "齐",
+        "pinyin": "qí",
+        "meaning": "alinhado / completo"
+      },
+      {
+        "hanzi": "济",
+        "pinyin": "jì",
+        "meaning": "ajudar / economia"
+      },
+      {
+        "hanzi": "剂",
+        "pinyin": "jì",
+        "meaning": "dose / reagente"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-211",
+    "number": 211,
+    "strokes": 15,
+    "radical": "齿",
+    "variant": "齒",
+    "pinyin": "chǐ",
+    "namePt": "Dente",
+    "significado": "Dentes, idade, mordida, engrenagem",
+    "evolucao": "Boca aberta mostrando fileiras de dentes superiores e inferiores.",
+    "deducao": "Funciona como pista semântica ligada ao corpo, pessoas ou emoções (dentes, idade, mordida, engrenagem), ajudando a reconhecer verbos e substantivos humanos.",
+    "categoria": "humano",
+    "exemplos": [
+      {
+        "hanzi": "齿",
+        "pinyin": "chǐ",
+        "meaning": "dente"
+      },
+      {
+        "hanzi": "龄",
+        "pinyin": "líng",
+        "meaning": "idade"
+      },
+      {
+        "hanzi": "咬",
+        "pinyin": "yǎo",
+        "meaning": "morder"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-212",
+    "number": 212,
+    "strokes": 16,
+    "radical": "龙",
+    "variant": "龍",
+    "pinyin": "lóng",
+    "namePt": "Dragão",
+    "significado": "Dragão chinês, sorte, realeza, vigor",
+    "evolucao": "Figura mítica sinuosa com chifres, escamas e corpo ondulante no céu.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de dragão (dragão chinês, sorte, realeza, vigor) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "龙",
+        "pinyin": "lóng",
+        "meaning": "dragão"
+      },
+      {
+        "hanzi": "笼",
+        "pinyin": "lóng",
+        "meaning": "gaiola / lanterna"
+      },
+      {
+        "hanzi": "庞",
+        "pinyin": "páng",
+        "meaning": "enorme"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-213",
+    "number": 213,
+    "strokes": 16,
+    "radical": "龟",
+    "variant": "龜",
+    "pinyin": "guī",
+    "namePt": "Tartaruga",
+    "significado": "Longevidade, estabilidade, cascos antigos",
+    "evolucao": "Perfil de uma tartaruga com cabeça, casco quadriculado e cauda.",
+    "deducao": "Ao ver este radical em uma palavra, associe o campo semântico de tartaruga (longevidade, estabilidade, cascos antigos) para deduzir o sentido geral.",
+    "categoria": "natureza",
+    "exemplos": [
+      {
+        "hanzi": "龟",
+        "pinyin": "guī",
+        "meaning": "tartaruga"
+      },
+      {
+        "hanzi": "海龟",
+        "pinyin": "hǎiguī",
+        "meaning": "tartaruga marinha"
+      },
+      {
+        "hanzi": "乌龟",
+        "pinyin": "wūguī",
+        "meaning": "cágado / tartaruga"
+      }
+    ]
+  },
+  {
+    "id": "kangxi-214",
+    "number": 214,
+    "strokes": 17,
+    "radical": "龠",
+    "pinyin": "yuè",
+    "namePt": "Flauta de bambu",
+    "significado": "Música antiga, harmonia, tubos sonoros",
+    "evolucao": "Conjunto de tubos de bambu amarrados lado a lado como uma flauta de pã.",
+    "deducao": "Indica artefatos, espaços, materiais ou ferramentas ligados a flauta de bambu (música antiga, harmonia, tubos sonoros) dentro de caracteres compostos.",
+    "categoria": "objeto",
+    "exemplos": [
+      {
+        "hanzi": "龠",
+        "pinyin": "yuè",
+        "meaning": "flauta antiga"
+      },
+      {
+        "hanzi": "钥",
+        "pinyin": "yào",
+        "meaning": "chave"
+      },
+      {
+        "hanzi": "跃",
+        "pinyin": "yuè",
+        "meaning": "saltar / avançar"
+      }
+    ]
+  }
+]

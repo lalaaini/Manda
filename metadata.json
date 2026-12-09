@@ -1,0 +1,10 @@
+{
+  "name": "HanziFlow",
+  "description": "Plataforma editorial interativa de estudo adaptativo, caligrafia Hanzi, laboratório de radicais, tutor com IA e simulados infinitos de Chinês Mandarim (HSK 1–6).",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
